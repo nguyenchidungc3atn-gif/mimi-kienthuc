@@ -1,0 +1,1929 @@
+{
+ "mimiPack": 1,
+ "ten": "Kiến thức của thầy Nguyễn Chí Dũng",
+ "ver": 1,
+ "ngay": "2026-12-27",
+ "tacgia": "Nguyễn Chí Dũng – Trường THCS và THPT An Thạnh 3",
+ "items": [
+  {
+   "id": "q:so nguyen to la gi",
+   "q": "Số nguyên tố là gì?",
+   "a": "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó. Ví dụ 2, 3, 5, 7, 11, 13."
+  },
+  {
+   "id": "q:hop so la gi",
+   "q": "Hợp số là gì?",
+   "a": "Hợp số là số tự nhiên lớn hơn 1 có nhiều hơn hai ước. Ví dụ 4, 6, 8, 9, 10. Số 0 và số 1 không là số nguyên tố, cũng không là hợp số."
+  },
+  {
+   "id": "q:so nguyen to nho nhat la so may",
+   "q": "Số nguyên tố nhỏ nhất là số mấy?",
+   "a": "Số nguyên tố nhỏ nhất là 2, và đó cũng là số nguyên tố chẵn duy nhất."
+  },
+  {
+   "id": "q:dau hieu chia het cho 2 la gi",
+   "q": "Dấu hiệu chia hết cho 2 là gì?",
+   "a": "Số có chữ số tận cùng là 0, 2, 4, 6, 8 thì chia hết cho 2."
+  },
+  {
+   "id": "q:dau hieu chia het cho 3 la gi",
+   "q": "Dấu hiệu chia hết cho 3 là gì?",
+   "a": "Số có tổng các chữ số chia hết cho 3 thì chia hết cho 3."
+  },
+  {
+   "id": "q:dau hieu chia het cho 5 la gi",
+   "q": "Dấu hiệu chia hết cho 5 là gì?",
+   "a": "Số có chữ số tận cùng là 0 hoặc 5 thì chia hết cho 5."
+  },
+  {
+   "id": "q:dau hieu chia het cho 9 la gi",
+   "q": "Dấu hiệu chia hết cho 9 là gì?",
+   "a": "Số có tổng các chữ số chia hết cho 9 thì chia hết cho 9."
+  },
+  {
+   "id": "q:uoc chung lon nhat la gi",
+   "q": "Ước chung lớn nhất là gì?",
+   "a": "Ước chung lớn nhất của hai số là số lớn nhất trong các ước chung của chúng. Ví dụ ước chung lớn nhất của 12 và 18 là 6."
+  },
+  {
+   "id": "q:boi chung nho nhat la gi",
+   "q": "Bội chung nhỏ nhất là gì?",
+   "a": "Bội chung nhỏ nhất của hai số là số nhỏ nhất khác 0 trong các bội chung của chúng. Ví dụ bội chung nhỏ nhất của 4 và 6 là 12."
+  },
+  {
+   "id": "q:phan so toi gian la gi",
+   "q": "Phân số tối giản là gì?",
+   "a": "Phân số tối giản là phân số mà tử và mẫu chỉ có ước chung là 1 và trừ 1. Ví dụ 2 phần 3."
+  },
+  {
+   "id": "q:muon cong hai phan so khac mau lam the nao",
+   "q": "Muốn cộng hai phân số khác mẫu làm thế nào?",
+   "a": "Quy đồng mẫu số hai phân số, rồi cộng các tử số và giữ nguyên mẫu chung."
+  },
+  {
+   "id": "q:muon chia hai phan so lam the nao",
+   "q": "Muốn chia hai phân số làm thế nào?",
+   "a": "Lấy phân số thứ nhất nhân với nghịch đảo của phân số thứ hai."
+  },
+  {
+   "id": "q:so doi cua mot so la gi",
+   "q": "Số đối của một số là gì?",
+   "a": "Số đối của a là trừ a, vì a cộng trừ a bằng 0. Ví dụ số đối của 5 là trừ 5."
+  },
+  {
+   "id": "q:gia tri tuyet doi la gi",
+   "q": "Giá trị tuyệt đối là gì?",
+   "a": "Giá trị tuyệt đối của một số là khoảng cách từ số đó đến số 0 trên trục số, luôn không âm. Ví dụ giá trị tuyệt đối của trừ 7 là 7."
+  },
+  {
+   "id": "q:so huu ti la gi",
+   "q": "Số hữu tỉ là gì?",
+   "a": "Số hữu tỉ là số viết được dưới dạng phân số a phần b, với a, b là số nguyên và b khác 0."
+  },
+  {
+   "id": "q:so vo ti la gi",
+   "q": "Số vô tỉ là gì?",
+   "a": "Số vô tỉ là số viết được dưới dạng số thập phân vô hạn không tuần hoàn, ví dụ căn bậc hai của 2, số pi."
+  },
+  {
+   "id": "q:can bac hai so hoc la gi",
+   "q": "Căn bậc hai số học là gì?",
+   "a": "Căn bậc hai số học của số a không âm là số x không âm sao cho x bình phương bằng a. Ví dụ căn bậc hai số học của 9 là 3."
+  },
+  {
+   "id": "q:so pi bang bao nhieu",
+   "q": "Số pi bằng bao nhiêu?",
+   "a": "Số pi xấp xỉ 3,14159. Trong tính toán thường lấy pi khoảng 3,14."
+  },
+  {
+   "id": "q:ti so phan tram tinh the nao",
+   "q": "Tỉ số phần trăm tính thế nào?",
+   "a": "Muốn tìm tỉ số phần trăm của a và b, lấy a chia b rồi nhân 100 và viết thêm kí hiệu phần trăm."
+  },
+  {
+   "id": "q:hang dang thuc binh phuong cua mot tong la gi",
+   "q": "Hằng đẳng thức bình phương của một tổng là gì?",
+   "a": "a cộng b, tất cả bình phương, bằng a bình phương cộng 2ab cộng b bình phương."
+  },
+  {
+   "id": "q:hang dang thuc binh phuong cua mot hieu la gi",
+   "q": "Hằng đẳng thức bình phương của một hiệu là gì?",
+   "a": "a trừ b, tất cả bình phương, bằng a bình phương trừ 2ab cộng b bình phương."
+  },
+  {
+   "id": "q:hieu hai binh phuong la gi",
+   "q": "Hiệu hai bình phương là gì?",
+   "a": "a bình phương trừ b bình phương bằng a trừ b nhân a cộng b."
+  },
+  {
+   "id": "q:lap phuong cua mot tong la gi",
+   "q": "Lập phương của một tổng là gì?",
+   "a": "a cộng b, tất cả lập phương, bằng a lập phương cộng 3 a bình phương b cộng 3 a b bình phương cộng b lập phương."
+  },
+  {
+   "id": "q:tong hai lap phuong la gi",
+   "q": "Tổng hai lập phương là gì?",
+   "a": "a lập phương cộng b lập phương bằng a cộng b nhân với a bình phương trừ ab cộng b bình phương."
+  },
+  {
+   "id": "q:hieu hai lap phuong la gi",
+   "q": "Hiệu hai lập phương là gì?",
+   "a": "a lập phương trừ b lập phương bằng a trừ b nhân với a bình phương cộng ab cộng b bình phương."
+  },
+  {
+   "id": "q:phuong trinh bac nhat mot an co dang gi",
+   "q": "Phương trình bậc nhất một ẩn có dạng gì?",
+   "a": "Phương trình bậc nhất một ẩn có dạng ax cộng b bằng 0, với a khác 0. Nghiệm là x bằng trừ b chia a."
+  },
+  {
+   "id": "q:cong thuc nghiem phuong trinh bac hai la gi",
+   "q": "Công thức nghiệm phương trình bậc hai là gì?",
+   "a": "Với ax bình phương cộng bx cộng c bằng 0, tính delta bằng b bình phương trừ 4ac. Nếu delta dương thì có hai nghiệm x bằng trừ b cộng hoặc trừ căn delta, chia 2a."
+  },
+  {
+   "id": "q:delta am thi phuong trinh bac hai the nao",
+   "q": "Delta âm thì phương trình bậc hai thế nào?",
+   "a": "Delta âm thì phương trình bậc hai vô nghiệm trên tập số thực."
+  },
+  {
+   "id": "q:delta bang 0 thi phuong trinh bac hai the nao",
+   "q": "Delta bằng 0 thì phương trình bậc hai thế nào?",
+   "a": "Delta bằng 0 thì phương trình có nghiệm kép x bằng trừ b chia 2a."
+  },
+  {
+   "id": "q:dinh li vi-et la gi",
+   "q": "Định lí Vi-ét là gì?",
+   "a": "Nếu phương trình bậc hai có hai nghiệm x1, x2 thì tổng x1 cộng x2 bằng trừ b chia a, tích x1 nhân x2 bằng c chia a."
+  },
+  {
+   "id": "q:ham so bac nhat co dang gi",
+   "q": "Hàm số bậc nhất có dạng gì?",
+   "a": "Hàm số bậc nhất có dạng y bằng ax cộng b, với a khác 0. Đồ thị là một đường thẳng. a dương thì hàm số đồng biến, a âm thì nghịch biến."
+  },
+  {
+   "id": "q:he so goc cua duong thang la gi",
+   "q": "Hệ số góc của đường thẳng là gì?",
+   "a": "Trong đường thẳng y bằng ax cộng b, hệ số a gọi là hệ số góc."
+  },
+  {
+   "id": "q:hai duong thang song song khi nao",
+   "q": "Hai đường thẳng song song khi nào?",
+   "a": "Hai đường thẳng y bằng ax cộng b và y bằng a phẩy x cộng b phẩy song song khi a bằng a phẩy và b khác b phẩy."
+  },
+  {
+   "id": "q:do thi ham so y bang ax binh phuong la gi",
+   "q": "Đồ thị hàm số y bằng ax bình phương là gì?",
+   "a": "Đồ thị hàm số y bằng ax bình phương, với a khác 0, là một đường parabol có đỉnh tại gốc tọa độ, nhận trục tung làm trục đối xứng."
+  },
+  {
+   "id": "q:bat dang thuc co-si la gi",
+   "q": "Bất đẳng thức Cô-si là gì?",
+   "a": "Với hai số không âm a và b, a cộng b chia 2 lớn hơn hoặc bằng căn bậc hai của ab. Dấu bằng xảy ra khi a bằng b."
+  },
+  {
+   "id": "q:dinh li pitago la gi",
+   "q": "Định lí Pitago là gì?",
+   "a": "Trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông."
+  },
+  {
+   "id": "q:dinh li pytago la gi",
+   "q": "Định lí Pytago là gì?",
+   "a": "Trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông."
+  },
+  {
+   "id": "q:tong ba goc trong mot tam giac bang bao nhieu",
+   "q": "Tổng ba góc trong một tam giác bằng bao nhiêu?",
+   "a": "Tổng ba góc trong một tam giác bằng 180 độ."
+  },
+  {
+   "id": "q:tong cac goc trong tu giac bang bao nhieu",
+   "q": "Tổng các góc trong tứ giác bằng bao nhiêu?",
+   "a": "Tổng bốn góc trong một tứ giác bằng 360 độ."
+  },
+  {
+   "id": "q:tam giac can la gi",
+   "q": "Tam giác cân là gì?",
+   "a": "Tam giác cân là tam giác có hai cạnh bằng nhau. Hai góc ở đáy của tam giác cân bằng nhau."
+  },
+  {
+   "id": "q:tam giac deu la gi",
+   "q": "Tam giác đều là gì?",
+   "a": "Tam giác đều là tam giác có ba cạnh bằng nhau, mỗi góc bằng 60 độ."
+  },
+  {
+   "id": "q:cac truong hop bang nhau cua tam giac la gi",
+   "q": "Các trường hợp bằng nhau của tam giác là gì?",
+   "a": "Có ba trường hợp: cạnh cạnh cạnh, cạnh góc cạnh, và góc cạnh góc."
+  },
+  {
+   "id": "q:duong trung tuyen cua tam giac la gi",
+   "q": "Đường trung tuyến của tam giác là gì?",
+   "a": "Đường trung tuyến là đoạn thẳng nối một đỉnh với trung điểm cạnh đối diện. Ba đường trung tuyến cắt nhau tại trọng tâm."
+  },
+  {
+   "id": "q:trong tam tam giac nam o dau",
+   "q": "Trọng tâm tam giác nằm ở đâu?",
+   "a": "Trọng tâm là giao điểm ba đường trung tuyến, nằm trên mỗi trung tuyến và cách đỉnh một khoảng bằng hai phần ba độ dài trung tuyến đó."
+  },
+  {
+   "id": "q:duong trung binh cua tam giac la gi",
+   "q": "Đường trung bình của tam giác là gì?",
+   "a": "Đường trung bình là đoạn nối trung điểm hai cạnh của tam giác. Nó song song với cạnh thứ ba và bằng một nửa cạnh ấy."
+  },
+  {
+   "id": "q:hinh binh hanh co tinh chat gi",
+   "q": "Hình bình hành có tính chất gì?",
+   "a": "Hình bình hành có các cạnh đối song song và bằng nhau, các góc đối bằng nhau, hai đường chéo cắt nhau tại trung điểm mỗi đường."
+  },
+  {
+   "id": "q:hinh cn co tinh chat gi",
+   "q": "Hình chữ nhật có tính chất gì?",
+   "a": "Hình chữ nhật có bốn góc vuông, các cạnh đối bằng nhau, hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường."
+  },
+  {
+   "id": "q:hinh thoi co tinh chat gi",
+   "q": "Hình thoi có tính chất gì?",
+   "a": "Hình thoi có bốn cạnh bằng nhau, hai đường chéo vuông góc với nhau và là phân giác các góc."
+  },
+  {
+   "id": "q:hinh vuong co tinh chat gi",
+   "q": "Hình vuông có tính chất gì?",
+   "a": "Hình vuông có bốn cạnh bằng nhau, bốn góc vuông, hai đường chéo bằng nhau, vuông góc và cắt nhau tại trung điểm mỗi đường."
+  },
+  {
+   "id": "q:goc noi tiep la gi",
+   "q": "Góc nội tiếp là gì?",
+   "a": "Góc nội tiếp là góc có đỉnh nằm trên đường tròn và hai cạnh chứa hai dây cung. Số đo góc nội tiếp bằng một nửa số đo cung bị chắn."
+  },
+  {
+   "id": "q:tu giac noi tiep la gi",
+   "q": "Tứ giác nội tiếp là gì?",
+   "a": "Tứ giác nội tiếp là tứ giác có bốn đỉnh nằm trên một đường tròn. Tổng hai góc đối của nó bằng 180 độ."
+  },
+  {
+   "id": "q:tiep tuyen cua duong tron la gi",
+   "q": "Tiếp tuyến của đường tròn là gì?",
+   "a": "Tiếp tuyến là đường thẳng chỉ có một điểm chung với đường tròn, và vuông góc với bán kính tại tiếp điểm."
+  },
+  {
+   "id": "q:cong thuc tinh chu vi hinh tron la gi",
+   "q": "Công thức tính chu vi hình tròn là gì?",
+   "a": "Chu vi hình tròn bằng 2 nhân pi nhân bán kính, hoặc pi nhân đường kính."
+  },
+  {
+   "id": "q:ti so luong giac sin la gi",
+   "q": "Tỉ số lượng giác sin là gì?",
+   "a": "Trong tam giác vuông, sin của góc nhọn bằng cạnh đối chia cạnh huyền."
+  },
+  {
+   "id": "q:ti so luong giac cos la gi",
+   "q": "Tỉ số lượng giác cos là gì?",
+   "a": "Trong tam giác vuông, cos của góc nhọn bằng cạnh kề chia cạnh huyền."
+  },
+  {
+   "id": "q:ti so luong giac tan la gi",
+   "q": "Tỉ số lượng giác tan là gì?",
+   "a": "Trong tam giác vuông, tan của góc nhọn bằng cạnh đối chia cạnh kề."
+  },
+  {
+   "id": "q:cau than chu nho sin cos tan la gi",
+   "q": "Câu thần chú nhớ sin cos tan là gì?",
+   "a": "Sin đi học, cos không hư, tan đoàn kết, cot kết đoàn. Nghĩa là sin bằng đối chia huyền, cos bằng kề chia huyền, tan bằng đối chia kề, cot bằng kề chia đối."
+  },
+  {
+   "id": "q:sin binh phuong cong cos binh phuong bang bao nhieu",
+   "q": "Sin bình phương cộng cos bình phương bằng bao nhiêu?",
+   "a": "Sin bình phương x cộng cos bình phương x luôn bằng 1."
+  },
+  {
+   "id": "q:dinh li co-sin trong tam giac la gi",
+   "q": "Định lí cô-sin trong tam giác là gì?",
+   "a": "a bình phương bằng b bình phương cộng c bình phương trừ 2bc nhân cos A."
+  },
+  {
+   "id": "q:dinh li sin trong tam giac la gi",
+   "q": "Định lí sin trong tam giác là gì?",
+   "a": "a chia sin A bằng b chia sin B bằng c chia sin C và bằng 2R, với R là bán kính đường tròn ngoại tiếp."
+  },
+  {
+   "id": "q:cap so nhan la gi",
+   "q": "Cấp số nhân là gì?",
+   "a": "Cấp số nhân là dãy số mà mỗi số hạng kể từ số thứ hai bằng số hạng đứng trước nhân với một số không đổi q gọi là công bội."
+  },
+  {
+   "id": "q:dao ham cua x mu n la gi",
+   "q": "Đạo hàm của x mũ n là gì?",
+   "a": "Đạo hàm của x mũ n bằng n nhân x mũ n trừ 1."
+  },
+  {
+   "id": "q:dao ham cua sin x la gi",
+   "q": "Đạo hàm của sin x là gì?",
+   "a": "Đạo hàm của sin x là cos x."
+  },
+  {
+   "id": "q:dao ham cua cos x la gi",
+   "q": "Đạo hàm của cos x là gì?",
+   "a": "Đạo hàm của cos x là trừ sin x."
+  },
+  {
+   "id": "q:dao ham cua e mu x la gi",
+   "q": "Đạo hàm của e mũ x là gì?",
+   "a": "Đạo hàm của e mũ x là chính e mũ x."
+  },
+  {
+   "id": "q:dao ham cua ln x la gi",
+   "q": "Đạo hàm của ln x là gì?",
+   "a": "Đạo hàm của ln x là 1 chia x, với x dương."
+  },
+  {
+   "id": "q:y nghia cua dao ham la gi",
+   "q": "Ý nghĩa của đạo hàm là gì?",
+   "a": "Đạo hàm cho biết tốc độ thay đổi của hàm số. Về hình học, đạo hàm tại một điểm là hệ số góc tiếp tuyến của đồ thị tại điểm đó."
+  },
+  {
+   "id": "q:ham so dong bien khi nao",
+   "q": "Hàm số đồng biến khi nào?",
+   "a": "Hàm số đồng biến trên một khoảng nếu đạo hàm lớn hơn hoặc bằng 0 trên khoảng đó, và chỉ bằng 0 tại hữu hạn điểm."
+  },
+  {
+   "id": "q:nguyen ham cua x mu n la gi",
+   "q": "Nguyên hàm của x mũ n là gì?",
+   "a": "Nguyên hàm của x mũ n là x mũ n cộng 1 chia n cộng 1, cộng hằng số C, với n khác trừ 1."
+  },
+  {
+   "id": "q:logarit la gi",
+   "q": "Logarit là gì?",
+   "a": "Logarit cơ số a của b là số mũ alpha sao cho a mũ alpha bằng b, với a dương khác 1 và b dương."
+  },
+  {
+   "id": "q:logarit cua mot tich bang gi",
+   "q": "Logarit của một tích bằng gì?",
+   "a": "Logarit cơ số a của tích bc bằng logarit cơ số a của b cộng logarit cơ số a của c."
+  },
+  {
+   "id": "q:hoan vi la gi",
+   "q": "Hoán vị là gì?",
+   "a": "Hoán vị của n phần tử là một cách sắp xếp n phần tử theo thứ tự. Số hoán vị bằng n giai thừa."
+  },
+  {
+   "id": "q:chinh hop va to hop khac nhau the nao",
+   "q": "Chỉnh hợp và tổ hợp khác nhau thế nào?",
+   "a": "Chỉnh hợp là chọn k phần tử có kể thứ tự, tổ hợp là chọn k phần tử không kể thứ tự."
+  },
+  {
+   "id": "q:giai thua la gi",
+   "q": "Giai thừa là gì?",
+   "a": "n giai thừa là tích các số tự nhiên từ 1 đến n. Ví dụ 5 giai thừa bằng 120. Quy ước 0 giai thừa bằng 1."
+  },
+  {
+   "id": "q:xac suat cua mot bien co tinh the nao",
+   "q": "Xác suất của một biến cố tính thế nào?",
+   "a": "Xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả có thể xảy ra, khi các kết quả đồng khả năng."
+  },
+  {
+   "id": "q:so trung binh cong la gi",
+   "q": "Số trung bình cộng là gì?",
+   "a": "Số trung bình cộng bằng tổng các giá trị chia cho số giá trị."
+  },
+  {
+   "id": "q:trung vi la gi",
+   "q": "Trung vị là gì?",
+   "a": "Trung vị là giá trị đứng giữa khi sắp xếp dãy số liệu theo thứ tự. Nếu số giá trị chẵn thì lấy trung bình hai số ở giữa."
+  },
+  {
+   "id": "q:mot cua mau so lieu la gi",
+   "q": "Mốt của mẫu số liệu là gì?",
+   "a": "Mốt là giá trị xuất hiện nhiều lần nhất trong mẫu số liệu."
+  },
+  {
+   "id": "q:vecto la gi",
+   "q": "Vectơ là gì?",
+   "a": "Vectơ là đoạn thẳng có hướng, có điểm đầu và điểm cuối."
+  },
+  {
+   "id": "q:hai vecto bang nhau khi nao",
+   "q": "Hai vectơ bằng nhau khi nào?",
+   "a": "Hai vectơ bằng nhau khi chúng cùng hướng và có cùng độ dài."
+  },
+  {
+   "id": "q:tich vo huong cua hai vecto la gi",
+   "q": "Tích vô hướng của hai vectơ là gì?",
+   "a": "Tích vô hướng của hai vectơ bằng tích độ dài hai vectơ nhân với cô-sin góc giữa chúng."
+  },
+  {
+   "id": "q:phuong trinh duong tron co dang gi",
+   "q": "Phương trình đường tròn có dạng gì?",
+   "a": "Đường tròn tâm I có tọa độ a, b và bán kính R có phương trình x trừ a bình phương cộng y trừ b bình phương bằng R bình phương."
+  },
+  {
+   "id": "q:hai mat phang song song khi nao",
+   "q": "Hai mặt phẳng song song khi nào?",
+   "a": "Hai mặt phẳng song song khi chúng không có điểm chung nào."
+  },
+  {
+   "id": "q:duong thang vuong goc voi mat phang khi nao",
+   "q": "Đường thẳng vuông góc với mặt phẳng khi nào?",
+   "a": "Đường thẳng vuông góc với mặt phẳng khi nó vuông góc với hai đường thẳng cắt nhau nằm trong mặt phẳng đó."
+  },
+  {
+   "id": "q:cong thuc the tich khoi chop la gi",
+   "q": "Công thức thể tích khối chóp là gì?",
+   "a": "Thể tích khối chóp bằng một phần ba diện tích đáy nhân chiều cao."
+  },
+  {
+   "id": "q:cong thuc the tich khoi lang tru la gi",
+   "q": "Công thức thể tích khối lăng trụ là gì?",
+   "a": "Thể tích khối lăng trụ bằng diện tích đáy nhân chiều cao."
+  },
+  {
+   "id": "q:cong thuc the tich khoi cau la gi",
+   "q": "Công thức thể tích khối cầu là gì?",
+   "a": "Thể tích khối cầu bằng bốn phần ba pi nhân bán kính lập phương."
+  },
+  {
+   "id": "q:cong thuc dien tich mat cau la gi",
+   "q": "Công thức diện tích mặt cầu là gì?",
+   "a": "Diện tích mặt cầu bằng 4 pi nhân bán kính bình phương."
+  },
+  {
+   "id": "q:ai la cha de cua hinh hoc",
+   "q": "Ai là cha đẻ của hình học?",
+   "a": "Ơ-clít, nhà toán học Hy Lạp cổ đại, được gọi là cha đẻ của hình học với bộ sách Cơ sở."
+  },
+  {
+   "id": "q:so 0 do ai phat minh",
+   "q": "Số 0 do ai phát minh?",
+   "a": "Người Ấn Độ cổ đại được ghi nhận là đã dùng số 0 như một con số thực sự, khoảng thế kỉ thứ 5 đến thứ 7."
+  },
+  {
+   "id": "q:giai fields la gi",
+   "q": "Giải Fields là gì?",
+   "a": "Giải Fields là giải thưởng lớn của toán học, trao bốn năm một lần cho nhà toán học dưới 40 tuổi. Giáo sư Ngô Bảo Châu của Việt Nam nhận giải năm 2010."
+  },
+  {
+   "id": "q:ngo bao chau la ai",
+   "q": "Ngô Bảo Châu là ai?",
+   "a": "Giáo sư Ngô Bảo Châu là nhà toán học Việt Nam, nhận Huy chương Fields năm 2010 nhờ chứng minh Bổ đề cơ bản của chương trình Langlands."
+  },
+  {
+   "id": "q:don vi do luc la gi",
+   "q": "Đơn vị đo lực là gì?",
+   "a": "Đơn vị đo lực là niu-tơn, kí hiệu N."
+  },
+  {
+   "id": "q:don vi do cong la gi",
+   "q": "Đơn vị đo công là gì?",
+   "a": "Đơn vị đo công và năng lượng là jun, kí hiệu J."
+  },
+  {
+   "id": "q:don vi do cong suat la gi",
+   "q": "Đơn vị đo công suất là gì?",
+   "a": "Đơn vị công suất là oát, kí hiệu W. Một oát bằng một jun trên giây."
+  },
+  {
+   "id": "q:don vi do ap suat la gi",
+   "q": "Đơn vị đo áp suất là gì?",
+   "a": "Đơn vị áp suất là pa-xcan, kí hiệu Pa, bằng một niu-tơn trên mét vuông."
+  },
+  {
+   "id": "q:khoi luong rieng la gi",
+   "q": "Khối lượng riêng là gì?",
+   "a": "Khối lượng riêng bằng khối lượng chia thể tích. Khối lượng riêng của nước khoảng 1000 ki-lô-gam trên mét khối."
+  },
+  {
+   "id": "q:ap suat tinh the nao",
+   "q": "Áp suất tính thế nào?",
+   "a": "Áp suất bằng áp lực chia diện tích bị ép."
+  },
+  {
+   "id": "q:dinh luat mot niu-ton la gi",
+   "q": "Định luật một Niu-tơn là gì?",
+   "a": "Định luật quán tính: nếu không có lực tác dụng hoặc các lực cân bằng nhau, vật đứng yên sẽ đứng yên, vật đang chuyển động sẽ chuyển động thẳng đều."
+  },
+  {
+   "id": "q:dinh luat hai niu-ton la gi",
+   "q": "Định luật hai Niu-tơn là gì?",
+   "a": "Gia tốc của vật tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng: lực bằng khối lượng nhân gia tốc."
+  },
+  {
+   "id": "q:dinh luat ba niu-ton la gi",
+   "q": "Định luật ba Niu-tơn là gì?",
+   "a": "Khi vật A tác dụng lực lên vật B thì vật B cũng tác dụng lại vật A một lực cùng độ lớn, ngược chiều."
+  },
+  {
+   "id": "q:dong nang tinh the nao",
+   "q": "Động năng tính thế nào?",
+   "a": "Động năng bằng một nửa khối lượng nhân bình phương vận tốc."
+  },
+  {
+   "id": "q:the nang trong truong tinh the nao",
+   "q": "Thế năng trọng trường tính thế nào?",
+   "a": "Thế năng trọng trường bằng khối lượng nhân gia tốc trọng trường nhân độ cao."
+  },
+  {
+   "id": "q:cong co hoc tinh the nao",
+   "q": "Công cơ học tính thế nào?",
+   "a": "Công bằng lực nhân quãng đường dịch chuyển theo phương của lực."
+  },
+  {
+   "id": "q:toc do anh sang la bao nhieu",
+   "q": "Tốc độ ánh sáng là bao nhiêu?",
+   "a": "Tốc độ ánh sáng trong chân không khoảng 300 nghìn ki-lô-mét mỗi giây."
+  },
+  {
+   "id": "q:toc do am thanh trong khong khi la bao nhieu",
+   "q": "Tốc độ âm thanh trong không khí là bao nhiêu?",
+   "a": "Âm thanh truyền trong không khí khoảng 340 mét mỗi giây. Âm không truyền được trong chân không."
+  },
+  {
+   "id": "q:vi sao thay chop truoc khi nghe sam",
+   "q": "Vì sao thấy chớp trước khi nghe sấm?",
+   "a": "Vì ánh sáng truyền nhanh hơn âm thanh rất nhiều, nên ta thấy tia chớp trước rồi mới nghe tiếng sấm."
+  },
+  {
+   "id": "q:dinh luat phan xa anh sang la gi",
+   "q": "Định luật phản xạ ánh sáng là gì?",
+   "a": "Tia phản xạ nằm trong mặt phẳng tới, và góc phản xạ bằng góc tới."
+  },
+  {
+   "id": "q:khuc xa anh sang la gi",
+   "q": "Khúc xạ ánh sáng là gì?",
+   "a": "Khúc xạ là hiện tượng tia sáng bị gãy khúc khi truyền qua mặt phân cách giữa hai môi trường trong suốt khác nhau."
+  },
+  {
+   "id": "q:vi sao bau troi co mau xanh",
+   "q": "Vì sao bầu trời có màu xanh?",
+   "a": "Vì ánh sáng xanh trong ánh sáng Mặt Trời bị các phân tử không khí tán xạ mạnh hơn các màu khác."
+  },
+  {
+   "id": "q:cau vong co may mau",
+   "q": "Cầu vồng có mấy màu?",
+   "a": "Cầu vồng thường được kể có 7 màu: đỏ, cam, vàng, lục, lam, chàm, tím."
+  },
+  {
+   "id": "q:thau kinh hoi tu la gi",
+   "q": "Thấu kính hội tụ là gì?",
+   "a": "Thấu kính hội tụ có phần giữa dày hơn phần rìa, làm chùm sáng song song hội tụ tại một điểm gọi là tiêu điểm."
+  },
+  {
+   "id": "q:dong dien la gi",
+   "q": "Dòng điện là gì?",
+   "a": "Dòng điện là dòng chuyển dời có hướng của các hạt mang điện."
+  },
+  {
+   "id": "q:don vi do dien tro la gi",
+   "q": "Đơn vị đo điện trở là gì?",
+   "a": "Đơn vị điện trở là ôm."
+  },
+  {
+   "id": "q:mach noi tiep co dac diem gi",
+   "q": "Mạch nối tiếp có đặc điểm gì?",
+   "a": "Trong mạch nối tiếp, cường độ dòng điện như nhau ở mọi điểm, hiệu điện thế toàn mạch bằng tổng hiệu điện thế các phần, điện trở tương đương bằng tổng các điện trở."
+  },
+  {
+   "id": "q:mach song song co dac diem gi",
+   "q": "Mạch song song có đặc điểm gì?",
+   "a": "Trong mạch song song, hiệu điện thế hai đầu các nhánh bằng nhau, cường độ mạch chính bằng tổng cường độ các nhánh."
+  },
+  {
+   "id": "q:dien ap nha minh la bao nhieu von",
+   "q": "Điện áp nhà mình là bao nhiêu vôn?",
+   "a": "Điện lưới sinh hoạt ở Việt Nam là 220 vôn. Không được chạm tay vào ổ điện hay dây điện hở."
+  },
+  {
+   "id": "q:nam cham co may cuc",
+   "q": "Nam châm có mấy cực?",
+   "a": "Nam châm có hai cực là cực Bắc và cực Nam. Cùng cực thì đẩy nhau, khác cực thì hút nhau."
+  },
+  {
+   "id": "q:nhiet do nuoc dong bang la bao nhieu",
+   "q": "Nhiệt độ nước đóng băng là bao nhiêu?",
+   "a": "Ở áp suất thường, nước đóng băng ở 0 độ C."
+  },
+  {
+   "id": "q:doi do c sang do f the nao",
+   "q": "Đổi độ C sang độ F thế nào?",
+   "a": "Độ F bằng độ C nhân 1,8 rồi cộng 32. Ví dụ 100 độ C bằng 212 độ F."
+  },
+  {
+   "id": "q:su nong chay la gi",
+   "q": "Sự nóng chảy là gì?",
+   "a": "Sự nóng chảy là sự chuyển từ thể rắn sang thể lỏng, ví dụ nước đá tan thành nước."
+  },
+  {
+   "id": "q:su bay hoi la gi",
+   "q": "Sự bay hơi là gì?",
+   "a": "Sự bay hơi là sự chuyển từ thể lỏng sang thể hơi xảy ra ở mặt thoáng chất lỏng."
+  },
+  {
+   "id": "q:vi sao tau sat noi duoc tren nuoc",
+   "q": "Vì sao tàu sắt nổi được trên nước?",
+   "a": "Vì tàu có hình dạng rỗng, chiếm thể tích lớn nên lực đẩy Ác-si-mét của nước đủ lớn để cân bằng trọng lượng tàu."
+  },
+  {
+   "id": "q:ai phat minh ra bong den dien",
+   "q": "Ai phát minh ra bóng đèn điện?",
+   "a": "Tô-mát Ê-đi-xơn là người làm cho bóng đèn sợi đốt trở nên bền và dùng rộng rãi vào năm 1879, dù trước đó đã có nhiều người thử nghiệm."
+  },
+  {
+   "id": "q:anh-xtanh la ai",
+   "q": "Anh-xtanh là ai?",
+   "a": "An-be Anh-xtanh là nhà vật lí nổi tiếng, tác giả thuyết tương đối, nhận giải Nô-ben Vật lí năm 1921."
+  },
+  {
+   "id": "q:nguyen to hoa hoc la gi",
+   "q": "Nguyên tố hóa học là gì?",
+   "a": "Nguyên tố hóa học là tập hợp những nguyên tử có cùng số proton trong hạt nhân."
+  },
+  {
+   "id": "q:ki hieu hoa hoc cua sat la gi",
+   "q": "Kí hiệu hóa học của sắt là gì?",
+   "a": "Kí hiệu hóa học của sắt là Fe."
+  },
+  {
+   "id": "q:ki hieu hoa hoc cua dong la gi",
+   "q": "Kí hiệu hóa học của đồng là gì?",
+   "a": "Kí hiệu hóa học của đồng là Cu."
+  },
+  {
+   "id": "q:ki hieu hoa hoc cua vang la gi",
+   "q": "Kí hiệu hóa học của vàng là gì?",
+   "a": "Kí hiệu hóa học của vàng là Au."
+  },
+  {
+   "id": "q:ki hieu hoa hoc cua bac la gi",
+   "q": "Kí hiệu hóa học của bạc là gì?",
+   "a": "Kí hiệu hóa học của bạc là Ag."
+  },
+  {
+   "id": "q:ki hieu hoa hoc cua natri la gi",
+   "q": "Kí hiệu hóa học của natri là gì?",
+   "a": "Kí hiệu hóa học của natri là Na."
+  },
+  {
+   "id": "q:cong thuc hoa hoc cua nuoc la gi",
+   "q": "Công thức hóa học của nước là gì?",
+   "a": "Công thức hóa học của nước là H2O, gồm 2 nguyên tử hiđro và 1 nguyên tử oxi."
+  },
+  {
+   "id": "q:cong thuc hoa hoc cua muoi an la gi",
+   "q": "Công thức hóa học của muối ăn là gì?",
+   "a": "Muối ăn là natri clorua, công thức NaCl."
+  },
+  {
+   "id": "q:cong thuc cua khi cacbonic la gi",
+   "q": "Công thức của khí cacbonic là gì?",
+   "a": "Khí cacbonic có công thức CO2."
+  },
+  {
+   "id": "q:cong thuc cua axit clohidric la gi",
+   "q": "Công thức của axit clohiđric là gì?",
+   "a": "Axit clohiđric có công thức HCl."
+  },
+  {
+   "id": "q:cong thuc cua axit sunfuric la gi",
+   "q": "Công thức của axit sunfuric là gì?",
+   "a": "Axit sunfuric có công thức H2SO4. Khi pha loãng phải rót từ từ axit vào nước, không làm ngược lại."
+  },
+  {
+   "id": "q:khong khi gom nhung khi nao",
+   "q": "Không khí gồm những khí nào?",
+   "a": "Không khí có khoảng 78 phần trăm khí nitơ, 21 phần trăm khí oxi, còn lại là khí khác như argon và cacbonic."
+  },
+  {
+   "id": "q:khi nao duy tri su chay",
+   "q": "Khí nào duy trì sự cháy?",
+   "a": "Khí oxi duy trì sự cháy và sự hô hấp."
+  },
+  {
+   "id": "q:phan ung hoa hoc la gi",
+   "q": "Phản ứng hóa học là gì?",
+   "a": "Phản ứng hóa học là quá trình biến đổi chất này thành chất khác."
+  },
+  {
+   "id": "q:dinh luat bao toan khoi luong la gi",
+   "q": "Định luật bảo toàn khối lượng là gì?",
+   "a": "Trong một phản ứng hóa học, tổng khối lượng các chất sản phẩm bằng tổng khối lượng các chất tham gia."
+  },
+  {
+   "id": "q:chat xuc tac la gi",
+   "q": "Chất xúc tác là gì?",
+   "a": "Chất xúc tác là chất làm tăng tốc độ phản ứng nhưng không bị tiêu hao sau phản ứng."
+  },
+  {
+   "id": "q:quy tim doi mau the nao",
+   "q": "Quỳ tím đổi màu thế nào?",
+   "a": "Quỳ tím hóa đỏ trong dung dịch axit và hóa xanh trong dung dịch bazơ."
+  },
+  {
+   "id": "q:kim loai nao o the long o nhiet do thuong",
+   "q": "Kim loại nào ở thể lỏng ở nhiệt độ thường?",
+   "a": "Thủy ngân là kim loại ở thể lỏng ở nhiệt độ thường. Hơi thủy ngân rất độc."
+  },
+  {
+   "id": "q:kim loai nao dan dien tot nhat",
+   "q": "Kim loại nào dẫn điện tốt nhất?",
+   "a": "Bạc dẫn điện tốt nhất, sau đó là đồng. Đồng rẻ hơn nên hay dùng làm dây điện."
+  },
+  {
+   "id": "q:vi sao sat bi gi",
+   "q": "Vì sao sắt bị gỉ?",
+   "a": "Sắt bị gỉ do tác dụng với oxi và hơi nước trong không khí. Sơn, bôi dầu mỡ hoặc mạ kim loại giúp chống gỉ."
+  },
+  {
+   "id": "q:mua axit la gi",
+   "q": "Mưa axit là gì?",
+   "a": "Mưa axit là mưa có tính axit do khí thải chứa lưu huỳnh và nitơ oxit hòa vào nước mưa, gây hại cây cối và công trình."
+  },
+  {
+   "id": "q:hieu ung nha kinh la gi",
+   "q": "Hiệu ứng nhà kính là gì?",
+   "a": "Hiệu ứng nhà kính là hiện tượng các khí như cacbonic, metan giữ nhiệt trong khí quyển, làm Trái Đất nóng lên."
+  },
+  {
+   "id": "q:bang tuan hoan do ai lap ra",
+   "q": "Bảng tuần hoàn do ai lập ra?",
+   "a": "Bảng tuần hoàn các nguyên tố hóa học do nhà hóa học Nga Men-đê-lê-ép công bố năm 1869."
+  },
+  {
+   "id": "q:hidrocacbon la gi",
+   "q": "Hiđrocacbon là gì?",
+   "a": "Hiđrocacbon là hợp chất hữu cơ chỉ chứa hai nguyên tố cacbon và hiđro, ví dụ metan CH4."
+  },
+  {
+   "id": "q:ancol etylic la gi",
+   "q": "Ancol etylic là gì?",
+   "a": "Ancol etylic hay rượu etylic có công thức C2H5OH, là chất lỏng dễ cháy, có trong rượu bia."
+  },
+  {
+   "id": "q:co the nguoi co bao nhieu xuong",
+   "q": "Cơ thể người có bao nhiêu xương?",
+   "a": "Cơ thể người trưởng thành có khoảng 206 chiếc xương."
+  },
+  {
+   "id": "q:co quan nao lon nhat co the nguoi",
+   "q": "Cơ quan nào lớn nhất cơ thể người?",
+   "a": "Da là cơ quan lớn nhất của cơ thể người."
+  },
+  {
+   "id": "q:xuong nao dai nhat co the nguoi",
+   "q": "Xương nào dài nhất cơ thể người?",
+   "a": "Xương đùi là xương dài nhất cơ thể người."
+  },
+  {
+   "id": "q:mau gom nhung thanh phan nao",
+   "q": "Máu gồm những thành phần nào?",
+   "a": "Máu gồm huyết tương và các tế bào máu: hồng cầu, bạch cầu và tiểu cầu."
+  },
+  {
+   "id": "q:hong cau co chuc nang gi",
+   "q": "Hồng cầu có chức năng gì?",
+   "a": "Hồng cầu vận chuyển oxi từ phổi đến các tế bào và mang khí cacbonic về phổi thải ra."
+  },
+  {
+   "id": "q:bach cau co chuc nang gi",
+   "q": "Bạch cầu có chức năng gì?",
+   "a": "Bạch cầu bảo vệ cơ thể, tiêu diệt vi khuẩn và chống lại bệnh tật."
+  },
+  {
+   "id": "q:tieu cau co chuc nang gi",
+   "q": "Tiểu cầu có chức năng gì?",
+   "a": "Tiểu cầu giúp đông máu khi bị thương, làm máu ngừng chảy."
+  },
+  {
+   "id": "q:co may nhom mau chinh",
+   "q": "Có mấy nhóm máu chính?",
+   "a": "Hệ nhóm máu ABO có 4 nhóm: A, B, AB và O."
+  },
+  {
+   "id": "q:he tieu hoa gom nhung co quan nao",
+   "q": "Hệ tiêu hóa gồm những cơ quan nào?",
+   "a": "Ống tiêu hóa gồm miệng, hầu, thực quản, dạ dày, ruột non, ruột già, hậu môn, cùng các tuyến tiêu hóa như gan, tụy, tuyến nước bọt."
+  },
+  {
+   "id": "q:thuc an duoc hap thu chu yeu o dau",
+   "q": "Thức ăn được hấp thụ chủ yếu ở đâu?",
+   "a": "Chất dinh dưỡng được hấp thụ chủ yếu ở ruột non."
+  },
+  {
+   "id": "q:phoi co chuc nang gi",
+   "q": "Phổi có chức năng gì?",
+   "a": "Phổi là nơi trao đổi khí: lấy oxi vào máu và thải khí cacbonic ra ngoài."
+  },
+  {
+   "id": "q:than co chuc nang gi",
+   "q": "Thận có chức năng gì?",
+   "a": "Thận lọc máu, loại bỏ chất thải và tạo thành nước tiểu."
+  },
+  {
+   "id": "q:nao bo co chuc nang gi",
+   "q": "Não bộ có chức năng gì?",
+   "a": "Não điều khiển, điều hòa mọi hoạt động của cơ thể, là trung tâm của suy nghĩ, trí nhớ và cảm xúc."
+  },
+  {
+   "id": "q:con nguoi co may giac quan",
+   "q": "Con người có mấy giác quan?",
+   "a": "Con người có 5 giác quan chính: thị giác, thính giác, khứu giác, vị giác và xúc giác."
+  },
+  {
+   "id": "q:vitamin c co trong thuc pham nao",
+   "q": "Vitamin C có trong thực phẩm nào?",
+   "a": "Vitamin C có nhiều trong rau xanh và trái cây như cam, chanh, ổi, bưởi."
+  },
+  {
+   "id": "q:vitamin d co tac dung gi",
+   "q": "Vitamin D có tác dụng gì?",
+   "a": "Vitamin D giúp cơ thể hấp thụ canxi, cho xương chắc khỏe. Da tạo được vitamin D khi tắm nắng sáng sớm."
+  },
+  {
+   "id": "q:thieu iot gay benh gi",
+   "q": "Thiếu iốt gây bệnh gì?",
+   "a": "Thiếu iốt có thể gây bướu cổ và ảnh hưởng phát triển trí tuệ. Dùng muối iốt giúp phòng bệnh."
+  },
+  {
+   "id": "q:adn la gi",
+   "q": "ADN là gì?",
+   "a": "ADN là phân tử mang thông tin di truyền, có cấu trúc xoắn kép, nằm chủ yếu trong nhân tế bào."
+  },
+  {
+   "id": "q:gen la gi",
+   "q": "Gen là gì?",
+   "a": "Gen là một đoạn ADN mang thông tin quy định một sản phẩm, ví dụ một loại prôtêin."
+  },
+  {
+   "id": "q:dot bien la gi",
+   "q": "Đột biến là gì?",
+   "a": "Đột biến là những biến đổi trong vật chất di truyền như gen hoặc nhiễm sắc thể."
+  },
+  {
+   "id": "q:ho hap o thuc vat la gi",
+   "q": "Hô hấp ở thực vật là gì?",
+   "a": "Hô hấp là quá trình cây lấy oxi, phân giải chất hữu cơ tạo năng lượng và thải khí cacbonic. Cây hô hấp cả ngày lẫn đêm."
+  },
+  {
+   "id": "q:re cay co chuc nang gi",
+   "q": "Rễ cây có chức năng gì?",
+   "a": "Rễ giữ cho cây đứng vững và hút nước, muối khoáng từ đất."
+  },
+  {
+   "id": "q:la cay co chuc nang gi",
+   "q": "Lá cây có chức năng gì?",
+   "a": "Lá cây quang hợp tạo chất hữu cơ, trao đổi khí và thoát hơi nước."
+  },
+  {
+   "id": "q:dong vat co xuong song gom nhung lop nao",
+   "q": "Động vật có xương sống gồm những lớp nào?",
+   "a": "Gồm các lớp cá, lưỡng cư, bò sát, chim và thú."
+  },
+  {
+   "id": "q:ca voi la ca hay thu",
+   "q": "Cá voi là cá hay thú?",
+   "a": "Cá voi là động vật có vú, thuộc lớp thú. Cá voi thở bằng phổi và nuôi con bằng sữa."
+  },
+  {
+   "id": "q:doi la chim hay thu",
+   "q": "Dơi là chim hay thú?",
+   "a": "Dơi là động vật có vú, là loài thú duy nhất bay được thật sự."
+  },
+  {
+   "id": "q:chuoi thuc an la gi",
+   "q": "Chuỗi thức ăn là gì?",
+   "a": "Chuỗi thức ăn là dãy các loài sinh vật có quan hệ dinh dưỡng, loài đứng trước là thức ăn của loài đứng sau. Ví dụ cỏ, châu chấu, ếch, rắn."
+  },
+  {
+   "id": "q:he sinh thai la gi",
+   "q": "Hệ sinh thái là gì?",
+   "a": "Hệ sinh thái gồm quần xã sinh vật và môi trường sống của chúng, tác động qua lại với nhau."
+  },
+  {
+   "id": "q:vi khuan la gi",
+   "q": "Vi khuẩn là gì?",
+   "a": "Vi khuẩn là sinh vật đơn bào rất nhỏ, chưa có nhân hoàn chỉnh. Có vi khuẩn có lợi như trong sữa chua, có vi khuẩn gây bệnh."
+  },
+  {
+   "id": "q:vi sao phai rua tay bang xa phong",
+   "q": "Vì sao phải rửa tay bằng xà phòng?",
+   "a": "Rửa tay bằng xà phòng loại bỏ vi khuẩn và vi rút trên tay, giúp phòng nhiều bệnh như tiêu chảy, cúm. Nên rửa ít nhất 20 giây."
+  },
+  {
+   "id": "q:dac-uyn la ai",
+   "q": "Đác-uyn là ai?",
+   "a": "Sác-lơ Đác-uyn là nhà tự nhiên học người Anh, nổi tiếng với thuyết tiến hóa bằng chọn lọc tự nhiên."
+  },
+  {
+   "id": "q:men-den la ai",
+   "q": "Men-đen là ai?",
+   "a": "Grê-go Men-đen là người đặt nền móng cho di truyền học nhờ các thí nghiệm lai đậu Hà Lan."
+  },
+  {
+   "id": "q:trai dat co may chau luc",
+   "q": "Trái Đất có mấy châu lục?",
+   "a": "Trái Đất thường được chia thành 6 châu lục: châu Á, châu Âu, châu Phi, châu Mỹ, châu Đại Dương và châu Nam Cực."
+  },
+  {
+   "id": "q:trai dat co may dai duong",
+   "q": "Trái Đất có mấy đại dương?",
+   "a": "Có 5 đại dương: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Bắc Băng Dương và Nam Đại Dương."
+  },
+  {
+   "id": "q:dai duong nao lon nhat",
+   "q": "Đại dương nào lớn nhất?",
+   "a": "Thái Bình Dương là đại dương lớn nhất thế giới."
+  },
+  {
+   "id": "q:chau luc nao lon nhat",
+   "q": "Châu lục nào lớn nhất?",
+   "a": "Châu Á là châu lục lớn nhất về diện tích và đông dân nhất."
+  },
+  {
+   "id": "q:nui cao nhat the gioi la nui nao",
+   "q": "Núi cao nhất thế giới là núi nào?",
+   "a": "Đỉnh Ê-vơ-rét thuộc dãy Hi-ma-lay-a là đỉnh núi cao nhất thế giới, cao hơn 8800 mét."
+  },
+  {
+   "id": "q:song dai nhat the gioi la song nao",
+   "q": "Sông dài nhất thế giới là sông nào?",
+   "a": "Sông Nin ở châu Phi và sông A-ma-dôn ở Nam Mỹ là hai sông dài nhất thế giới, mỗi sông dài khoảng 6400 đến 6700 ki-lô-mét tùy cách đo."
+  },
+  {
+   "id": "q:sa mac lon nhat the gioi la sa mac nao",
+   "q": "Sa mạc lớn nhất thế giới là sa mạc nào?",
+   "a": "Sa mạc nóng lớn nhất là Xa-ha-ra ở châu Phi. Nếu tính cả hoang mạc lạnh thì Nam Cực lớn nhất."
+  },
+  {
+   "id": "q:nuoc nao rong nhat the gioi",
+   "q": "Nước nào rộng nhất thế giới?",
+   "a": "Liên bang Nga là nước có diện tích lớn nhất thế giới."
+  },
+  {
+   "id": "q:trai dat quay quanh mat troi mat bao lau",
+   "q": "Trái Đất quay quanh Mặt Trời mất bao lâu?",
+   "a": "Trái Đất quay một vòng quanh Mặt Trời mất khoảng 365 ngày 6 giờ, tức một năm."
+  },
+  {
+   "id": "q:trai dat tu quay quanh truc mat bao lau",
+   "q": "Trái Đất tự quay quanh trục mất bao lâu?",
+   "a": "Trái Đất tự quay một vòng quanh trục mất khoảng 24 giờ, sinh ra ngày và đêm."
+  },
+  {
+   "id": "q:vi sao co cac mua trong nam",
+   "q": "Vì sao có các mùa trong năm?",
+   "a": "Vì trục Trái Đất nghiêng và giữ nguyên hướng khi Trái Đất chuyển động quanh Mặt Trời, nên mỗi nơi nhận lượng ánh sáng khác nhau theo thời gian."
+  },
+  {
+   "id": "q:duong xich dao la gi",
+   "q": "Đường xích đạo là gì?",
+   "a": "Đường xích đạo là đường vĩ tuyến lớn nhất, chia Trái Đất thành nửa cầu Bắc và nửa cầu Nam."
+  },
+  {
+   "id": "q:kinh tuyen goc di qua dau",
+   "q": "Kinh tuyến gốc đi qua đâu?",
+   "a": "Kinh tuyến gốc, kinh tuyến 0 độ, đi qua đài thiên văn Grin-uých ở Luân Đôn, nước Anh."
+  },
+  {
+   "id": "q:viet nam nam o dau",
+   "q": "Việt Nam nằm ở đâu?",
+   "a": "Việt Nam nằm ở phía đông bán đảo Đông Dương, thuộc khu vực Đông Nam Á, giáp Biển Đông."
+  },
+  {
+   "id": "q:viet nam giap nhung nuoc nao",
+   "q": "Việt Nam giáp những nước nào?",
+   "a": "Trên đất liền, Việt Nam giáp Trung Quốc ở phía bắc, Lào và Cam-pu-chia ở phía tây."
+  },
+  {
+   "id": "q:thu do cua viet nam la gi",
+   "q": "Thủ đô của Việt Nam là gì?",
+   "a": "Thủ đô của Việt Nam là Hà Nội."
+  },
+  {
+   "id": "q:thanh pho lon nhat viet nam la thanh pho nao",
+   "q": "Thành phố lớn nhất Việt Nam là thành phố nào?",
+   "a": "Thành phố Hồ Chí Minh là thành phố đông dân nhất Việt Nam."
+  },
+  {
+   "id": "q:hai quan dao cua viet nam la gi",
+   "q": "Hai quần đảo của Việt Nam là gì?",
+   "a": "Hai quần đảo lớn của Việt Nam trên Biển Đông là Hoàng Sa và Trường Sa."
+  },
+  {
+   "id": "q:dao lon nhat viet nam la dao nao",
+   "q": "Đảo lớn nhất Việt Nam là đảo nào?",
+   "a": "Phú Quốc là đảo lớn nhất Việt Nam."
+  },
+  {
+   "id": "q:song me cong chay vao viet nam goi la gi",
+   "q": "Sông Mê Công chảy vào Việt Nam gọi là gì?",
+   "a": "Đoạn sông Mê Công chảy qua Việt Nam gọi là sông Cửu Long, đổ ra biển bằng nhiều cửa sông."
+  },
+  {
+   "id": "q:dong bang song cuu long co dac diem gi",
+   "q": "Đồng bằng sông Cửu Long có đặc điểm gì?",
+   "a": "Đồng bằng sông Cửu Long là vựa lúa lớn nhất nước, có nhiều kênh rạch, trái cây và thủy sản."
+  },
+  {
+   "id": "q:cu lao dung la gi",
+   "q": "Cù Lao Dung là gì?",
+   "a": "Cù Lao Dung là cù lao nằm giữa sông Hậu, gần cửa biển, nổi tiếng với vườn mía, cây trái và rừng bần."
+  },
+  {
+   "id": "q:vinh ha long o dau",
+   "q": "Vịnh Hạ Long ở đâu?",
+   "a": "Vịnh Hạ Long ở tỉnh Quảng Ninh, được UNESCO công nhận là Di sản thiên nhiên thế giới."
+  },
+  {
+   "id": "q:dong phong nha o dau",
+   "q": "Động Phong Nha ở đâu?",
+   "a": "Vườn quốc gia Phong Nha – Kẻ Bàng ở tỉnh Quảng Bình, có nhiều hang động đẹp, trong đó có hang Sơn Đoòng rất lớn."
+  },
+  {
+   "id": "q:khi hau viet nam the nao",
+   "q": "Khí hậu Việt Nam thế nào?",
+   "a": "Việt Nam có khí hậu nhiệt đới gió mùa ẩm. Miền Nam có hai mùa mưa và khô rõ rệt."
+  },
+  {
+   "id": "q:dong dat la gi",
+   "q": "Động đất là gì?",
+   "a": "Động đất là sự rung chuyển của vỏ Trái Đất do các mảng kiến tạo dịch chuyển hoặc núi lửa hoạt động."
+  },
+  {
+   "id": "q:nui lua la gi",
+   "q": "Núi lửa là gì?",
+   "a": "Núi lửa là nơi mắc-ma nóng chảy từ trong lòng đất phun trào lên mặt đất."
+  },
+  {
+   "id": "q:bao la gi",
+   "q": "Bão là gì?",
+   "a": "Bão là vùng gió xoáy rất mạnh kèm mưa lớn, hình thành trên biển nhiệt đới. Khi có bão cần ở trong nhà kiên cố và theo dõi tin dự báo."
+  },
+  {
+   "id": "q:khi co bao phai lam gi",
+   "q": "Khi có bão phải làm gì?",
+   "a": "Theo dõi tin dự báo, chằng chống nhà cửa, dự trữ nước uống, thức ăn, đèn pin. Ở trong nhà kiên cố, tránh xa cửa kính, cây to, cột điện và không ra sông biển."
+  },
+  {
+   "id": "q:ai la vi vua dau tien cua nuoc ta theo truyen thuyet",
+   "q": "Ai là vị vua đầu tiên của nước ta theo truyền thuyết?",
+   "a": "Theo truyền thuyết, các Vua Hùng là những vị vua đầu tiên, lập nên nước Văn Lang."
+  },
+  {
+   "id": "q:nha nuoc dau tien cua nuoc ta la gi",
+   "q": "Nhà nước đầu tiên của nước ta là gì?",
+   "a": "Nhà nước Văn Lang của các Vua Hùng là nhà nước đầu tiên của nước ta."
+  },
+  {
+   "id": "q:gio to hung vuong la ngay nao",
+   "q": "Giỗ Tổ Hùng Vương là ngày nào?",
+   "a": "Giỗ Tổ Hùng Vương là ngày 10 tháng 3 âm lịch."
+  },
+  {
+   "id": "q:an duong vuong lap nuoc gi",
+   "q": "An Dương Vương lập nước gì?",
+   "a": "An Dương Vương lập nước Âu Lạc, đóng đô ở Cổ Loa và xây thành Cổ Loa."
+  },
+  {
+   "id": "q:hai ba trung khoi nghia nam nao",
+   "q": "Hai Bà Trưng khởi nghĩa năm nào?",
+   "a": "Hai Bà Trưng khởi nghĩa năm 40 chống quân Hán."
+  },
+  {
+   "id": "q:ba trieu la ai",
+   "q": "Bà Triệu là ai?",
+   "a": "Bà Triệu tên là Triệu Thị Trinh, lãnh đạo khởi nghĩa chống quân Ngô năm 248."
+  },
+  {
+   "id": "q:ly bi lap nuoc gi",
+   "q": "Lý Bí lập nước gì?",
+   "a": "Năm 544, Lý Bí lên ngôi, tức Lý Nam Đế, đặt tên nước là Vạn Xuân."
+  },
+  {
+   "id": "q:ngo quyen la ai",
+   "q": "Ngô Quyền là ai?",
+   "a": "Ngô Quyền là người đánh tan quân Nam Hán trên sông Bạch Đằng năm 938, mở ra thời kì độc lập lâu dài."
+  },
+  {
+   "id": "q:dinh bo linh la ai",
+   "q": "Đinh Bộ Lĩnh là ai?",
+   "a": "Đinh Bộ Lĩnh dẹp loạn 12 sứ quân, lên ngôi năm 968, đặt tên nước là Đại Cồ Việt."
+  },
+  {
+   "id": "q:ly thai to doi do nam nao",
+   "q": "Lý Thái Tổ dời đô năm nào?",
+   "a": "Năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra Đại La và đổi tên là Thăng Long."
+  },
+  {
+   "id": "q:ly thuong kiet la ai",
+   "q": "Lý Thường Kiệt là ai?",
+   "a": "Lý Thường Kiệt là danh tướng nhà Lý, chỉ huy chống quân Tống, nổi tiếng với trận phòng tuyến sông Như Nguyệt."
+  },
+  {
+   "id": "q:tran hung dao la ai",
+   "q": "Trần Hưng Đạo là ai?",
+   "a": "Trần Hưng Đạo tên là Trần Quốc Tuấn, vị tướng tài ba lãnh đạo quân dân nhà Trần đánh thắng quân Nguyên Mông."
+  },
+  {
+   "id": "q:nha tran danh thang quan nguyen mong may lan",
+   "q": "Nhà Trần đánh thắng quân Nguyên Mông mấy lần?",
+   "a": "Nhà Trần ba lần đánh thắng quân Nguyên Mông, vào các năm 1258, 1285 và 1288."
+  },
+  {
+   "id": "q:le loi la ai",
+   "q": "Lê Lợi là ai?",
+   "a": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn đánh đuổi quân Minh, lên ngôi năm 1428, tức vua Lê Thái Tổ."
+  },
+  {
+   "id": "q:nguyen trai la ai",
+   "q": "Nguyễn Trãi là ai?",
+   "a": "Nguyễn Trãi là nhà quân sự, nhà văn hóa lớn, mưu sĩ của Lê Lợi, tác giả Bình Ngô đại cáo."
+  },
+  {
+   "id": "q:quang trung la ai",
+   "q": "Quang Trung là ai?",
+   "a": "Quang Trung tức Nguyễn Huệ, anh hùng áo vải Tây Sơn, đánh tan quân Xiêm năm 1785 và quân Thanh năm 1789."
+  },
+  {
+   "id": "q:tran ngoc hoi dong da nam nao",
+   "q": "Trận Ngọc Hồi Đống Đa năm nào?",
+   "a": "Trận Ngọc Hồi – Đống Đa diễn ra Tết Kỷ Dậu năm 1789, vua Quang Trung đánh tan quân Thanh."
+  },
+  {
+   "id": "q:nha nguyen thanh lap nam nao",
+   "q": "Nhà Nguyễn thành lập năm nào?",
+   "a": "Năm 1802, Nguyễn Ánh lên ngôi, lập ra nhà Nguyễn, đóng đô ở Phú Xuân, nay là Huế."
+  },
+  {
+   "id": "q:phap bat dau xam luoc viet nam nam nao",
+   "q": "Pháp bắt đầu xâm lược Việt Nam năm nào?",
+   "a": "Năm 1858, thực dân Pháp nổ súng xâm lược nước ta ở Đà Nẵng."
+  },
+  {
+   "id": "q:bac ho ra di tim duong cuu nuoc nam nao",
+   "q": "Bác Hồ ra đi tìm đường cứu nước năm nào?",
+   "a": "Ngày 5 tháng 6 năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng ra đi tìm đường cứu nước."
+  },
+  {
+   "id": "q:dang cong san viet nam thanh lap ngay nao",
+   "q": "Đảng Cộng sản Việt Nam thành lập ngày nào?",
+   "a": "Đảng Cộng sản Việt Nam được thành lập ngày 3 tháng 2 năm 1930."
+  },
+  {
+   "id": "q:cach mang thang tam thanh cong nam nao",
+   "q": "Cách mạng tháng Tám thành công năm nào?",
+   "a": "Cách mạng tháng Tám thành công năm 1945. Ngày 2 tháng 9 năm 1945, Bác Hồ đọc Tuyên ngôn độc lập."
+  },
+  {
+   "id": "q:ngay quoc khanh la ngay nao",
+   "q": "Ngày Quốc khánh là ngày nào?",
+   "a": "Ngày Quốc khánh nước Cộng hòa xã hội chủ nghĩa Việt Nam là ngày 2 tháng 9."
+  },
+  {
+   "id": "q:vo nguyen giap la ai",
+   "q": "Võ Nguyên Giáp là ai?",
+   "a": "Đại tướng Võ Nguyên Giáp là vị tướng tài ba, chỉ huy chiến dịch Điện Biên Phủ năm 1954."
+  },
+  {
+   "id": "q:hiep dinh gio-ne-vo ki nam nao",
+   "q": "Hiệp định Giơ-ne-vơ kí năm nào?",
+   "a": "Hiệp định Giơ-ne-vơ về Đông Dương được kí năm 1954, chấm dứt chiến tranh với Pháp."
+  },
+  {
+   "id": "q:hiep dinh pa-ri ki nam nao",
+   "q": "Hiệp định Pa-ri kí năm nào?",
+   "a": "Hiệp định Pa-ri về Việt Nam được kí ngày 27 tháng 1 năm 1973."
+  },
+  {
+   "id": "q:ngay thong nhat dat nuoc la ngay nao",
+   "q": "Ngày thống nhất đất nước là ngày nào?",
+   "a": "Ngày 30 tháng 4 năm 1975, miền Nam hoàn toàn giải phóng, đất nước thống nhất."
+  },
+  {
+   "id": "q:doi moi bat dau nam nao",
+   "q": "Đổi mới bắt đầu năm nào?",
+   "a": "Công cuộc Đổi mới bắt đầu từ Đại hội Đảng lần thứ 6, năm 1986."
+  },
+  {
+   "id": "q:ngay nha giao viet nam la ngay nao",
+   "q": "Ngày Nhà giáo Việt Nam là ngày nào?",
+   "a": "Ngày Nhà giáo Việt Nam là ngày 20 tháng 11."
+  },
+  {
+   "id": "q:ngay thanh lap quan doi nhan dan la ngay nao",
+   "q": "Ngày thành lập Quân đội nhân dân là ngày nào?",
+   "a": "Quân đội nhân dân Việt Nam thành lập ngày 22 tháng 12 năm 1944."
+  },
+  {
+   "id": "q:ngay thanh lap doan thanh nien la ngay nao",
+   "q": "Ngày thành lập Đoàn thanh niên là ngày nào?",
+   "a": "Đoàn Thanh niên Cộng sản Hồ Chí Minh thành lập ngày 26 tháng 3 năm 1931."
+  },
+  {
+   "id": "q:ngay quoc te phu nu la ngay nao",
+   "q": "Ngày Quốc tế Phụ nữ là ngày nào?",
+   "a": "Ngày Quốc tế Phụ nữ là ngày 8 tháng 3. Ngày Phụ nữ Việt Nam là ngày 20 tháng 10."
+  },
+  {
+   "id": "q:ngay quoc te thieu nhi la ngay nao",
+   "q": "Ngày Quốc tế Thiếu nhi là ngày nào?",
+   "a": "Ngày Quốc tế Thiếu nhi là ngày 1 tháng 6."
+  },
+  {
+   "id": "q:chien tranh the gioi thu2 ket thuc nam nao",
+   "q": "Chiến tranh thế giới thứ hai kết thúc năm nào?",
+   "a": "Chiến tranh thế giới thứ hai kết thúc năm 1945."
+  },
+  {
+   "id": "q:ai la nguoi dau tien dat chan len mat trang",
+   "q": "Ai là người đầu tiên đặt chân lên Mặt Trăng?",
+   "a": "Nhà du hành Mỹ Nin Ác-xtơ-rông là người đầu tiên đặt chân lên Mặt Trăng, năm 1969."
+  },
+  {
+   "id": "q:ai la nguoi viet nam dau tien bay vao vu tru",
+   "q": "Ai là người Việt Nam đầu tiên bay vào vũ trụ?",
+   "a": "Phạm Tuân là người Việt Nam và người châu Á đầu tiên bay vào vũ trụ, năm 1980."
+  },
+  {
+   "id": "q:truyen kieu co ten goc la gi",
+   "q": "Truyện Kiều có tên gốc là gì?",
+   "a": "Truyện Kiều có tên gốc là Đoạn trường tân thanh, gồm 3254 câu thơ lục bát."
+  },
+  {
+   "id": "q:nguyen du la ai",
+   "q": "Nguyễn Du là ai?",
+   "a": "Nguyễn Du là đại thi hào dân tộc, tác giả Truyện Kiều."
+  },
+  {
+   "id": "q:ai la tac gia bai banh troi nuoc",
+   "q": "Ai là tác giả bài Bánh trôi nước?",
+   "a": "Bài thơ Bánh trôi nước là của nữ sĩ Hồ Xuân Hương."
+  },
+  {
+   "id": "q:ai la tac gia bai qua deo ngang",
+   "q": "Ai là tác giả bài Qua Đèo Ngang?",
+   "a": "Bài Qua Đèo Ngang là của Bà Huyện Thanh Quan."
+  },
+  {
+   "id": "q:ai la tac gia binh ngo dai cao",
+   "q": "Ai là tác giả Bình Ngô đại cáo?",
+   "a": "Bình Ngô đại cáo do Nguyễn Trãi viết năm 1428, được xem là bản tuyên ngôn độc lập thứ hai của dân tộc."
+  },
+  {
+   "id": "q:nam quoc son ha la cua ai",
+   "q": "Nam quốc sơn hà là của ai?",
+   "a": "Bài thơ Nam quốc sơn hà tương truyền của Lý Thường Kiệt, được xem là bản tuyên ngôn độc lập đầu tiên của nước ta."
+  },
+  {
+   "id": "q:hich tuong si la cua ai",
+   "q": "Hịch tướng sĩ là của ai?",
+   "a": "Hịch tướng sĩ là của Trần Quốc Tuấn, tức Hưng Đạo Đại Vương."
+  },
+  {
+   "id": "q:ai la tac gia luc van tien",
+   "q": "Ai là tác giả Lục Vân Tiên?",
+   "a": "Truyện Lục Vân Tiên là của Nguyễn Đình Chiểu, nhà thơ yêu nước Nam Bộ."
+  },
+  {
+   "id": "q:ai la tac gia bai ban den choi nha",
+   "q": "Ai là tác giả bài Bạn đến chơi nhà?",
+   "a": "Bài Bạn đến chơi nhà là của Nguyễn Khuyến."
+  },
+  {
+   "id": "q:ai la tac gia chi pheo",
+   "q": "Ai là tác giả Chí Phèo?",
+   "a": "Truyện ngắn Chí Phèo là của nhà văn Nam Cao."
+  },
+  {
+   "id": "q:ai la tac gia vo chong a phu",
+   "q": "Ai là tác giả Vợ chồng A Phủ?",
+   "a": "Vợ chồng A Phủ là của nhà văn Tô Hoài."
+  },
+  {
+   "id": "q:ai la tac gia de men phieu luu ki",
+   "q": "Ai là tác giả Dế Mèn phiêu lưu kí?",
+   "a": "Dế Mèn phiêu lưu kí là của nhà văn Tô Hoài."
+  },
+  {
+   "id": "q:ai la tac gia tat den",
+   "q": "Ai là tác giả Tắt đèn?",
+   "a": "Tiểu thuyết Tắt đèn là của nhà văn Ngô Tất Tố, có nhân vật chị Dậu."
+  },
+  {
+   "id": "q:ai la tac gia vo nhat",
+   "q": "Ai là tác giả Vợ nhặt?",
+   "a": "Truyện ngắn Vợ nhặt là của nhà văn Kim Lân."
+  },
+  {
+   "id": "q:ai la tac gia lang",
+   "q": "Ai là tác giả Làng?",
+   "a": "Truyện ngắn Làng là của nhà văn Kim Lân, có nhân vật ông Hai."
+  },
+  {
+   "id": "q:ai la tac gia chiec luoc nga",
+   "q": "Ai là tác giả Chiếc lược ngà?",
+   "a": "Chiếc lược ngà là của nhà văn Nguyễn Quang Sáng."
+  },
+  {
+   "id": "q:ai la tac gia lang le sa pa",
+   "q": "Ai là tác giả Lặng lẽ Sa Pa?",
+   "a": "Lặng lẽ Sa Pa là của nhà văn Nguyễn Thành Long."
+  },
+  {
+   "id": "q:ai la tac gia nhung ngoi sao xa xoi",
+   "q": "Ai là tác giả Những ngôi sao xa xôi?",
+   "a": "Những ngôi sao xa xôi là của nhà văn Lê Minh Khuê."
+  },
+  {
+   "id": "q:ai la tac gia bai tay tien",
+   "q": "Ai là tác giả bài Tây Tiến?",
+   "a": "Bài thơ Tây Tiến là của nhà thơ Quang Dũng."
+  },
+  {
+   "id": "q:ai la tac gia bai viet bac",
+   "q": "Ai là tác giả bài Việt Bắc?",
+   "a": "Bài thơ Việt Bắc là của nhà thơ Tố Hữu."
+  },
+  {
+   "id": "q:ai la tac gia bai song",
+   "q": "Ai là tác giả bài Sóng?",
+   "a": "Bài thơ Sóng là của nữ sĩ Xuân Quỳnh."
+  },
+  {
+   "id": "q:ai la tac gia bai day thon vi da",
+   "q": "Ai là tác giả bài Đây thôn Vĩ Dạ?",
+   "a": "Bài Đây thôn Vĩ Dạ là của nhà thơ Hàn Mặc Tử."
+  },
+  {
+   "id": "q:ai la tac gia bai trang giang",
+   "q": "Ai là tác giả bài Tràng giang?",
+   "a": "Bài Tràng giang là của nhà thơ Huy Cận."
+  },
+  {
+   "id": "q:ai la tac gia bai voi vang",
+   "q": "Ai là tác giả bài Vội vàng?",
+   "a": "Bài Vội vàng là của nhà thơ Xuân Diệu."
+  },
+  {
+   "id": "q:ai la tac gia bai bep lua",
+   "q": "Ai là tác giả bài Bếp lửa?",
+   "a": "Bài thơ Bếp lửa là của nhà thơ Bằng Việt."
+  },
+  {
+   "id": "q:ai la tac gia bai mua xuan nho nho",
+   "q": "Ai là tác giả bài Mùa xuân nho nhỏ?",
+   "a": "Bài Mùa xuân nho nhỏ là của nhà thơ Thanh Hải."
+  },
+  {
+   "id": "q:ai la tac gia bai sang thu",
+   "q": "Ai là tác giả bài Sang thu?",
+   "a": "Bài Sang thu là của nhà thơ Hữu Thỉnh."
+  },
+  {
+   "id": "q:ai la tac gia bai vieng lang bac",
+   "q": "Ai là tác giả bài Viếng lăng Bác?",
+   "a": "Bài Viếng lăng Bác là của nhà thơ Viễn Phương."
+  },
+  {
+   "id": "q:ai la tac gia bai doan thuyen danh ca",
+   "q": "Ai là tác giả bài Đoàn thuyền đánh cá?",
+   "a": "Bài Đoàn thuyền đánh cá là của nhà thơ Huy Cận."
+  },
+  {
+   "id": "q:ai la tac gia bai anh trang",
+   "q": "Ai là tác giả bài Ánh trăng?",
+   "a": "Bài Ánh trăng là của nhà thơ Nguyễn Duy."
+  },
+  {
+   "id": "q:ai la tac gia nhat ki trong tu",
+   "q": "Ai là tác giả Nhật kí trong tù?",
+   "a": "Nhật kí trong tù là tập thơ chữ Hán của Chủ tịch Hồ Chí Minh, viết khi bị giam ở Trung Quốc năm 1942 đến 1943."
+  },
+  {
+   "id": "q:tho luc bat la gi",
+   "q": "Thơ lục bát là gì?",
+   "a": "Thơ lục bát gồm các cặp câu sáu chữ và tám chữ, chữ thứ sáu câu sáu vần với chữ thứ sáu câu tám."
+  },
+  {
+   "id": "q:so sanh la gi",
+   "q": "So sánh là gì?",
+   "a": "So sánh là đối chiếu sự vật này với sự vật khác có nét tương đồng để tăng sức gợi hình, gợi cảm. Ví dụ: Trẻ em như búp trên cành."
+  },
+  {
+   "id": "q:nhan hoa la gi",
+   "q": "Nhân hóa là gì?",
+   "a": "Nhân hóa là gọi hoặc tả con vật, đồ vật bằng những từ ngữ dùng cho con người, làm chúng trở nên gần gũi."
+  },
+  {
+   "id": "q:diep ngu la gi",
+   "q": "Điệp ngữ là gì?",
+   "a": "Điệp ngữ là lặp lại từ ngữ hoặc cả câu để nhấn mạnh, gây ấn tượng."
+  },
+  {
+   "id": "q:noi qua la gi",
+   "q": "Nói quá là gì?",
+   "a": "Nói quá là phóng đại mức độ, quy mô của sự việc để nhấn mạnh, ví dụ: Mồ hôi thánh thót như mưa ruộng cày."
+  },
+  {
+   "id": "q:tu dong nghia la gi",
+   "q": "Từ đồng nghĩa là gì?",
+   "a": "Từ đồng nghĩa là những từ có nghĩa giống nhau hoặc gần giống nhau, ví dụ: siêng năng, chăm chỉ, cần cù."
+  },
+  {
+   "id": "q:tu trai nghia la gi",
+   "q": "Từ trái nghĩa là gì?",
+   "a": "Từ trái nghĩa là những từ có nghĩa trái ngược nhau, ví dụ: cao và thấp, nóng và lạnh."
+  },
+  {
+   "id": "q:tu lay la gi",
+   "q": "Từ láy là gì?",
+   "a": "Từ láy là từ có các tiếng lặp lại âm hoặc vần, ví dụ: long lanh, xinh xắn, ào ào."
+  },
+  {
+   "id": "q:cau ghep la gi",
+   "q": "Câu ghép là gì?",
+   "a": "Câu ghép là câu có từ hai cụm chủ ngữ vị ngữ trở lên, mỗi cụm có quan hệ ý nghĩa với nhau."
+  },
+  {
+   "id": "q:van nghi luan la gi",
+   "q": "Văn nghị luận là gì?",
+   "a": "Văn nghị luận là kiểu văn dùng lí lẽ và dẫn chứng để thuyết phục người đọc về một quan điểm."
+  },
+  {
+   "id": "q:mo bai van nghi luan the nao",
+   "q": "Mở bài văn nghị luận thế nào?",
+   "a": "Mở bài giới thiệu vấn đề cần bàn và nêu khái quát quan điểm của mình. Có thể mở trực tiếp hoặc dẫn dắt từ một câu nói, câu chuyện."
+  },
+  {
+   "id": "q:hello nghia la gi",
+   "q": "Hello nghĩa là gì?",
+   "a": "Hello nghĩa là xin chào."
+  },
+  {
+   "id": "q:thank you nghia la gi",
+   "q": "Thank you nghĩa là gì?",
+   "a": "Thank you nghĩa là cảm ơn. Trả lời là You're welcome, nghĩa là không có gì."
+  },
+  {
+   "id": "q:good morning nghia la gi",
+   "q": "Good morning nghĩa là gì?",
+   "a": "Good morning nghĩa là chào buổi sáng."
+  },
+  {
+   "id": "q:how are you tra loi the nao",
+   "q": "How are you trả lời thế nào?",
+   "a": "Có thể trả lời: I'm fine, thank you. And you? Nghĩa là: Tôi khỏe, cảm ơn. Còn bạn?"
+  },
+  {
+   "id": "q:what is your name tra loi the nao",
+   "q": "What is your name trả lời thế nào?",
+   "a": "Trả lời: My name is, rồi nói tên mình. Ví dụ: My name is Lan."
+  },
+  {
+   "id": "q:cac ngay trong tuan bang tieng anh la gi",
+   "q": "Các ngày trong tuần bằng tiếng Anh là gì?",
+   "a": "Monday thứ Hai, Tuesday thứ Ba, Wednesday thứ Tư, Thursday thứ Năm, Friday thứ Sáu, Saturday thứ Bảy, Sunday Chủ nhật."
+  },
+  {
+   "id": "q:cac thang trong nam bang tieng anh la gi",
+   "q": "Các tháng trong năm bằng tiếng Anh là gì?",
+   "a": "January, February, March, April, May, June, July, August, September, October, November, December, từ tháng 1 đến tháng 12."
+  },
+  {
+   "id": "q:thi hien tai don dung khi nao",
+   "q": "Thì hiện tại đơn dùng khi nào?",
+   "a": "Thì hiện tại đơn dùng cho thói quen, sự thật hiển nhiên. Ví dụ: The sun rises in the east. Với ngôi thứ ba số ít, động từ thêm s hoặc es."
+  },
+  {
+   "id": "q:thi hien tai tiep dien dung khi nao",
+   "q": "Thì hiện tại tiếp diễn dùng khi nào?",
+   "a": "Thì hiện tại tiếp diễn dùng cho hành động đang xảy ra lúc nói. Cấu trúc: am, is, are cộng động từ thêm ing."
+  },
+  {
+   "id": "q:thi qua khu don dung khi nao",
+   "q": "Thì quá khứ đơn dùng khi nào?",
+   "a": "Thì quá khứ đơn dùng cho hành động đã xảy ra và kết thúc trong quá khứ. Động từ có quy tắc thêm ed, ví dụ: I played football yesterday."
+  },
+  {
+   "id": "q:thi tuong lai don dung khi nao",
+   "q": "Thì tương lai đơn dùng khi nào?",
+   "a": "Thì tương lai đơn dùng will cộng động từ nguyên mẫu, diễn tả việc sẽ làm hoặc quyết định ngay lúc nói."
+  },
+  {
+   "id": "q:thi hien tai hoan thanh dung khi nao",
+   "q": "Thì hiện tại hoàn thành dùng khi nào?",
+   "a": "Thì hiện tại hoàn thành, have hoặc has cộng quá khứ phân từ, dùng cho việc đã xảy ra và còn liên quan đến hiện tại. Hay đi với since, for, already, yet."
+  },
+  {
+   "id": "q:mao tu a va an khac nhau the nao",
+   "q": "Mạo từ a và an khác nhau thế nào?",
+   "a": "Dùng an trước từ bắt đầu bằng nguyên âm, ví dụ an apple. Dùng a trước phụ âm, ví dụ a book."
+  },
+  {
+   "id": "q:so sanh hon trong tieng anh the nao",
+   "q": "So sánh hơn trong tiếng Anh thế nào?",
+   "a": "Tính từ ngắn thêm er và than, ví dụ taller than. Tính từ dài dùng more và than, ví dụ more beautiful than."
+  },
+  {
+   "id": "q:so sanh nhat trong tieng anh the nao",
+   "q": "So sánh nhất trong tiếng Anh thế nào?",
+   "a": "Tính từ ngắn dùng the và thêm est, ví dụ the tallest. Tính từ dài dùng the most, ví dụ the most beautiful."
+  },
+  {
+   "id": "q:toan hoc tieng anh la gi",
+   "q": "Toán học tiếng Anh là gì?",
+   "a": "Toán học tiếng Anh là mathematics, nói ngắn là maths hoặc math."
+  },
+  {
+   "id": "q:giao vien tieng anh la gi",
+   "q": "Giáo viên tiếng Anh là gì?",
+   "a": "Giáo viên tiếng Anh là teacher."
+  },
+  {
+   "id": "q:hoc sinh tieng anh la gi",
+   "q": "Học sinh tiếng Anh là gì?",
+   "a": "Học sinh tiếng Anh là student hoặc pupil."
+  },
+  {
+   "id": "q:truong hoc tieng anh la gi",
+   "q": "Trường học tiếng Anh là gì?",
+   "a": "Trường học tiếng Anh là school."
+  },
+  {
+   "id": "q:meo hoc tu vung tieng anh la gi",
+   "q": "Mẹo học từ vựng tiếng Anh là gì?",
+   "a": "Học mỗi ngày 5 đến 10 từ, đặt câu với từ mới, ôn lại sau 1 ngày, 3 ngày và 1 tuần. Nghe và nói to sẽ nhớ lâu hơn."
+  },
+  {
+   "id": "q:may tinh gom nhung bo phan chinh nao",
+   "q": "Máy tính gồm những bộ phận chính nào?",
+   "a": "Máy tính gồm bộ xử lí trung tâm CPU, bộ nhớ, thiết bị lưu trữ, thiết bị vào như bàn phím, chuột và thiết bị ra như màn hình, máy in."
+  },
+  {
+   "id": "q:phan cung va phan mem khac nhau the nao",
+   "q": "Phần cứng và phần mềm khác nhau thế nào?",
+   "a": "Phần cứng là các bộ phận vật lí cầm nắm được. Phần mềm là các chương trình chạy trên máy, như Word, trình duyệt."
+  },
+  {
+   "id": "q:he dieu hanh la gi",
+   "q": "Hệ điều hành là gì?",
+   "a": "Hệ điều hành là phần mềm quản lí máy tính và giúp người dùng chạy các chương trình khác. Ví dụ Windows, Android, iOS."
+  },
+  {
+   "id": "q:internet la gi",
+   "q": "Internet là gì?",
+   "a": "Internet là mạng máy tính toàn cầu kết nối hàng tỉ thiết bị, giúp trao đổi thông tin."
+  },
+  {
+   "id": "q:trinh duyet web la gi",
+   "q": "Trình duyệt web là gì?",
+   "a": "Trình duyệt web là phần mềm để xem trang web, ví dụ Chrome, Edge, Firefox, Cốc Cốc."
+  },
+  {
+   "id": "q:vi rut may tinh la gi",
+   "q": "Vi rút máy tính là gì?",
+   "a": "Vi rút máy tính là chương trình độc hại tự lây lan, phá hỏng dữ liệu hoặc đánh cắp thông tin. Không mở tệp lạ, cài phần mềm diệt vi rút."
+  },
+  {
+   "id": "q:thuat toan la gi",
+   "q": "Thuật toán là gì?",
+   "a": "Thuật toán là dãy các bước rõ ràng, theo thứ tự, để giải quyết một bài toán."
+  },
+  {
+   "id": "q:phim tat sao chep la gi",
+   "q": "Phím tắt sao chép là gì?",
+   "a": "Trên Windows, nhấn Ctrl cộng C để sao chép, Ctrl cộng V để dán, Ctrl cộng X để cắt, Ctrl cộng Z để hoàn tác."
+  },
+  {
+   "id": "q:phim tat luu tep la gi",
+   "q": "Phím tắt lưu tệp là gì?",
+   "a": "Nhấn Ctrl cộng S để lưu tệp đang làm."
+  },
+  {
+   "id": "q:tri tue nhan tao la gi",
+   "q": "Trí tuệ nhân tạo là gì?",
+   "a": "Trí tuệ nhân tạo, gọi tắt là AI, là khả năng của máy tính học hỏi và làm những việc cần trí thông minh như hiểu tiếng nói, nhận dạng hình ảnh."
+  },
+  {
+   "id": "q:lua dao tren mang nhan biet the nao",
+   "q": "Lừa đảo trên mạng nhận biết thế nào?",
+   "a": "Cẩn thận khi có người lạ hứa trúng thưởng, nhờ chuyển tiền, đòi mã OTP hoặc gửi đường link lạ. Không bao giờ cho ai mã OTP và mật khẩu. Hỏi bố mẹ, thầy cô khi nghi ngờ."
+  },
+  {
+   "id": "q:dung mang xa hoi an toan the nao",
+   "q": "Dùng mạng xã hội an toàn thế nào?",
+   "a": "Không đăng thông tin cá nhân như địa chỉ, số điện thoại, không kết bạn với người lạ, suy nghĩ trước khi đăng và báo người lớn khi bị bắt nạt trên mạng."
+  },
+  {
+   "id": "q:excel dung de lam gi",
+   "q": "Excel dùng để làm gì?",
+   "a": "Excel là phần mềm bảng tính, dùng để nhập số liệu, tính toán bằng công thức, sắp xếp và vẽ biểu đồ."
+  },
+  {
+   "id": "q:ham sum trong excel la gi",
+   "q": "Hàm SUM trong Excel là gì?",
+   "a": "Hàm SUM dùng để tính tổng. Ví dụ bằng SUM, mở ngoặc A1 hai chấm A10, đóng ngoặc, là tổng các ô từ A1 đến A10."
+  },
+  {
+   "id": "q:ham average trong excel la gi",
+   "q": "Hàm AVERAGE trong Excel là gì?",
+   "a": "Hàm AVERAGE dùng để tính trung bình cộng các ô."
+  },
+  {
+   "id": "q:gap dam chay phai lam sao",
+   "q": "Gặp đám cháy phải làm sao?",
+   "a": "Bình tĩnh, hô to báo mọi người, gọi 114. Cúi thấp người, che mũi bằng khăn ướt, thoát ra theo lối thoát hiểm, không đi thang máy."
+  },
+  {
+   "id": "q:so dien thoai khan cap la gi",
+   "q": "Số điện thoại khẩn cấp là gì?",
+   "a": "113 là công an, 114 là cứu hỏa và cứu nạn, 115 là cấp cứu y tế."
+  },
+  {
+   "id": "q:so dien thoai cuu hoa la gi",
+   "q": "Số điện thoại cứu hỏa là gì?",
+   "a": "Gọi 114 để báo cháy, cứu hỏa và cứu nạn cứu hộ."
+  },
+  {
+   "id": "q:so dien thoai cap cuu la gi",
+   "q": "Số điện thoại cấp cứu là gì?",
+   "a": "Gọi 115 để gọi cấp cứu y tế."
+  },
+  {
+   "id": "q:so dien thoai cong an la gi",
+   "q": "Số điện thoại công an là gì?",
+   "a": "Gọi 113 để báo công an khi cần giúp đỡ về an ninh."
+  },
+  {
+   "id": "q:bi chay mau cam phai lam sao",
+   "q": "Bị chảy máu cam phải làm sao?",
+   "a": "Ngồi thẳng, hơi cúi đầu về trước, bóp chặt hai cánh mũi khoảng 10 phút, thở bằng miệng. Không ngửa đầu ra sau. Nếu chảy lâu không cầm thì đến cơ sở y tế."
+  },
+  {
+   "id": "q:bi ong dot phai lam sao",
+   "q": "Bị ong đốt phải làm sao?",
+   "a": "Rời xa chỗ có ong, lấy ngòi ra nếu còn, rửa sạch bằng xà phòng và chườm lạnh. Nếu khó thở, sưng mặt thì phải đi cấp cứu ngay."
+  },
+  {
+   "id": "q:bi cho can phai lam sao",
+   "q": "Bị chó cắn phải làm sao?",
+   "a": "Rửa vết thương ngay bằng xà phòng dưới vòi nước chảy khoảng 15 phút, rồi đến cơ sở y tế để được tư vấn tiêm phòng dại."
+  },
+  {
+   "id": "q:bi dien giat phai lam sao",
+   "q": "Bị điện giật phải làm sao?",
+   "a": "Không chạm tay trực tiếp vào người bị điện giật. Ngắt cầu dao điện hoặc dùng vật khô không dẫn điện như cây gỗ khô để tách nạn nhân, rồi gọi 115."
+  },
+  {
+   "id": "q:khi di xe dap can chu y gi",
+   "q": "Khi đi xe đạp cần chú ý gì?",
+   "a": "Đi bên phải đường, không đi hàng ba, không buông tay, không lạng lách, xin đường bằng tay khi rẽ và đội mũ bảo hiểm."
+  },
+  {
+   "id": "q:di xe may co phai doi mu bao hiem khong",
+   "q": "Đi xe máy có phải đội mũ bảo hiểm không?",
+   "a": "Có. Người ngồi trên xe máy, xe máy điện, kể cả trẻ em, đều phải đội mũ bảo hiểm và cài quai đúng cách."
+  },
+  {
+   "id": "q:den giao thong mau vang nghia la gi",
+   "q": "Đèn giao thông màu vàng nghĩa là gì?",
+   "a": "Đèn vàng báo hiệu sắp chuyển sang đèn đỏ, phải giảm tốc độ và dừng trước vạch, trừ khi đã đi quá vạch dừng."
+  },
+  {
+   "id": "q:lam sao de hoc tot hon",
+   "q": "Làm sao để học tốt hơn?",
+   "a": "Học đều mỗi ngày, nghe giảng và ghi chép, làm bài tập ngay sau khi học, tự kiểm tra lại kiến thức, ngủ đủ giấc và hỏi thầy cô khi chưa hiểu."
+  },
+  {
+   "id": "q:lam sao de tap trung khi hoc",
+   "q": "Làm sao để tập trung khi học?",
+   "a": "Để điện thoại xa, chọn chỗ yên tĩnh, học từng khoảng 25 đến 30 phút rồi nghỉ 5 phút, đặt mục tiêu nhỏ cho mỗi lần học."
+  },
+  {
+   "id": "q:lam sao de nho bai lau",
+   "q": "Làm sao để nhớ bài lâu?",
+   "a": "Tự nhắc lại bài mà không nhìn sách, ôn lại nhiều lần cách nhau vài ngày, giảng lại cho bạn và làm bài tập vận dụng."
+  },
+  {
+   "id": "q:lam sao de quan li thoi gian",
+   "q": "Làm sao để quản lí thời gian?",
+   "a": "Lập thời gian biểu, làm việc quan trọng trước, chia việc lớn thành việc nhỏ và hạn chế dùng điện thoại khi học."
+  },
+  {
+   "id": "q:bi ban treu choc phai lam sao",
+   "q": "Bị bạn trêu chọc phải làm sao?",
+   "a": "Bình tĩnh nói rõ là mình không thích, tránh đánh nhau, đi cùng bạn bè và kể với thầy cô, bố mẹ để được giúp đỡ."
+  },
+  {
+   "id": "q:lam sao de co nhieu ban",
+   "q": "Làm sao để có nhiều bạn?",
+   "a": "Hãy chào hỏi, lắng nghe, giúp đỡ bạn, giữ lời hứa và tôn trọng sự khác biệt của mỗi người."
+  },
+  {
+   "id": "q:loi chao khi gap thay co the nao",
+   "q": "Lời chào khi gặp thầy cô thế nào?",
+   "a": "Đứng ngay ngắn, nhìn thầy cô và chào lễ phép: Em chào thầy ạ, hoặc em chào cô ạ."
+  },
+  {
+   "id": "q:nam dieu bac ho day la gi",
+   "q": "Năm điều Bác Hồ dạy là gì?",
+   "a": "Một, yêu Tổ quốc, yêu đồng bào. Hai, học tập tốt, lao động tốt. Ba, đoàn kết tốt, kỉ luật tốt. Bốn, giữ gìn vệ sinh thật tốt. Năm, khiêm tốn, thật thà, dũng cảm."
+  },
+  {
+   "id": "q:tiet kiem dien the nao",
+   "q": "Tiết kiệm điện thế nào?",
+   "a": "Tắt đèn, quạt khi ra khỏi phòng, rút sạc khi không dùng, tận dụng ánh sáng tự nhiên và để điều hòa khoảng 26 độ."
+  },
+  {
+   "id": "q:tiet kiem nuoc the nao",
+   "q": "Tiết kiệm nước thế nào?",
+   "a": "Khóa vòi khi đánh răng, sửa vòi rò rỉ, dùng nước vo gạo tưới cây và không xả nước lãng phí."
+  },
+  {
+   "id": "q:bao ve moi truong the nao",
+   "q": "Bảo vệ môi trường thế nào?",
+   "a": "Bỏ rác đúng nơi quy định, phân loại rác, hạn chế túi ni lông và đồ nhựa dùng một lần, trồng cây xanh và tiết kiệm điện nước."
+  },
+  {
+   "id": "q:an uong the nao cho khoe",
+   "q": "Ăn uống thế nào cho khỏe?",
+   "a": "Ăn đủ bữa, nhiều rau và trái cây, uống đủ nước, hạn chế đồ chiên, nước ngọt và đồ ăn vặt, ăn sáng trước khi đi học."
+  },
+  {
+   "id": "q:hoc sinh nen ngu bao nhieu tieng",
+   "q": "Học sinh nên ngủ bao nhiêu tiếng?",
+   "a": "Học sinh tuổi thiếu niên nên ngủ khoảng 8 đến 10 tiếng mỗi đêm."
+  },
+  {
+   "id": "q:doc sach co loi ich gi",
+   "q": "Đọc sách có lợi ích gì?",
+   "a": "Đọc sách giúp mở rộng hiểu biết, tăng vốn từ, rèn khả năng tập trung và trí tưởng tượng."
+  },
+  {
+   "id": "q:phong van xin viec can chu y gi",
+   "q": "Phỏng vấn xin việc cần chú ý gì?",
+   "a": "Tìm hiểu trước về nơi mình xin việc, ăn mặc gọn gàng, đến sớm, trả lời trung thực, ngắn gọn và tự tin."
+  },
+  {
+   "id": "q:he mat troi co may hanh tinh",
+   "q": "Hệ Mặt Trời có mấy hành tinh?",
+   "a": "Hệ Mặt Trời có 8 hành tinh: Sao Thủy, Sao Kim, Trái Đất, Sao Hỏa, Sao Mộc, Sao Thổ, Sao Thiên Vương, Sao Hải Vương."
+  },
+  {
+   "id": "q:hanh tinh nao lon nhat he mat troi",
+   "q": "Hành tinh nào lớn nhất hệ Mặt Trời?",
+   "a": "Sao Mộc là hành tinh lớn nhất hệ Mặt Trời."
+  },
+  {
+   "id": "q:hanh tinh nao gan mat troi nhat",
+   "q": "Hành tinh nào gần Mặt Trời nhất?",
+   "a": "Sao Thủy là hành tinh gần Mặt Trời nhất."
+  },
+  {
+   "id": "q:hanh tinh nao co vanh dai dep nhat",
+   "q": "Hành tinh nào có vành đai đẹp nhất?",
+   "a": "Sao Thổ nổi tiếng với hệ vành đai rất đẹp gồm băng và đá."
+  },
+  {
+   "id": "q:mat trang la gi",
+   "q": "Mặt Trăng là gì?",
+   "a": "Mặt Trăng là vệ tinh tự nhiên duy nhất của Trái Đất. Mặt Trăng không tự phát sáng mà phản chiếu ánh sáng Mặt Trời."
+  },
+  {
+   "id": "q:anh sang mat troi den trai dat mat bao lau",
+   "q": "Ánh sáng Mặt Trời đến Trái Đất mất bao lâu?",
+   "a": "Ánh sáng Mặt Trời đến Trái Đất mất khoảng 8 phút 20 giây."
+  },
+  {
+   "id": "q:nam nhuan la gi",
+   "q": "Năm nhuận là gì?",
+   "a": "Năm nhuận dương lịch có 366 ngày, tháng Hai có 29 ngày. Thường cứ 4 năm có một năm nhuận."
+  },
+  {
+   "id": "q:mot nam co bao nhieu tuan",
+   "q": "Một năm có bao nhiêu tuần?",
+   "a": "Một năm có 52 tuần và thêm 1 hoặc 2 ngày."
+  },
+  {
+   "id": "q:mot gio co bao nhieu giay",
+   "q": "Một giờ có bao nhiêu giây?",
+   "a": "Một giờ có 60 phút, tức 3600 giây."
+  },
+  {
+   "id": "q:mot ki-lo-met bang bao nhieu met",
+   "q": "Một ki-lô-mét bằng bao nhiêu mét?",
+   "a": "Một ki-lô-mét bằng 1000 mét."
+  },
+  {
+   "id": "q:mot tan bang bao nhieu ki-lo-gam",
+   "q": "Một tấn bằng bao nhiêu ki-lô-gam?",
+   "a": "Một tấn bằng 1000 ki-lô-gam. Một tạ bằng 100 ki-lô-gam, một yến bằng 10 ki-lô-gam."
+  },
+  {
+   "id": "q:mot hec-ta bang bao nhieu met vuong",
+   "q": "Một héc-ta bằng bao nhiêu mét vuông?",
+   "a": "Một héc-ta bằng 10 nghìn mét vuông."
+  },
+  {
+   "id": "q:mot lit bang bao nhieu mi-li-lit",
+   "q": "Một lít bằng bao nhiêu mi-li-lít?",
+   "a": "Một lít bằng 1000 mi-li-lít, và bằng một đề-xi-mét khối."
+  },
+  {
+   "id": "q:mot the ki la bao nhieu nam",
+   "q": "Một thế kỉ là bao nhiêu năm?",
+   "a": "Một thế kỉ là 100 năm. Thế kỉ 21 tính từ năm 2001 đến năm 2100."
+  },
+  {
+   "id": "q:mot thap ki la bao nhieu nam",
+   "q": "Một thập kỉ là bao nhiêu năm?",
+   "a": "Một thập kỉ là 10 năm."
+  },
+  {
+   "id": "q:chu so la ma viet the nao",
+   "q": "Chữ số La Mã viết thế nào?",
+   "a": "I là 1, V là 5, X là 10, L là 50, C là 100, D là 500, M là 1000. Ví dụ XXI là 21."
+  },
+  {
+   "id": "q:the van hoi to chuc may nam mot lan",
+   "q": "Thế vận hội tổ chức mấy năm một lần?",
+   "a": "Thế vận hội Mùa hè, tức Olympic, tổ chức 4 năm một lần."
+  },
+  {
+   "id": "q:bong da moi doi co may cau thu",
+   "q": "Bóng đá mỗi đội có mấy cầu thủ?",
+   "a": "Mỗi đội bóng đá có 11 cầu thủ trên sân, kể cả thủ môn."
+  },
+  {
+   "id": "q:tran bong da keo dai bao lau",
+   "q": "Trận bóng đá kéo dài bao lâu?",
+   "a": "Một trận bóng đá có hai hiệp, mỗi hiệp 45 phút, cộng thêm thời gian bù giờ."
+  },
+  {
+   "id": "q:co vua co bao nhieu quan",
+   "q": "Cờ vua có bao nhiêu quân?",
+   "a": "Mỗi bên có 16 quân: 1 vua, 1 hậu, 2 xe, 2 tượng, 2 mã và 8 tốt. Bàn cờ có 64 ô."
+  },
+  {
+   "id": "q:lien hop quoc thanh lap nam nao",
+   "q": "Liên hợp quốc thành lập năm nào?",
+   "a": "Liên hợp quốc thành lập năm 1945. Việt Nam là thành viên từ năm 1977."
+  },
+  {
+   "id": "q:asean la gi",
+   "q": "ASEAN là gì?",
+   "a": "ASEAN là Hiệp hội các quốc gia Đông Nam Á, thành lập năm 1967. Việt Nam gia nhập năm 1995."
+  },
+  {
+   "id": "q:kim tu thap o dau",
+   "q": "Kim tự tháp ở đâu?",
+   "a": "Các kim tự tháp nổi tiếng nhất ở Ai Cập, gần thủ đô Cai-rô, là lăng mộ của các vua Pha-ra-ông cổ đại."
+  },
+  {
+   "id": "q:van ly truong thanh o dau",
+   "q": "Vạn Lý Trường Thành ở đâu?",
+   "a": "Vạn Lý Trường Thành ở Trung Quốc, là công trình phòng thủ dài hàng nghìn ki-lô-mét được xây qua nhiều triều đại."
+  },
+  {
+   "id": "q:thap ep-phen o dau",
+   "q": "Tháp Ép-phen ở đâu?",
+   "a": "Tháp Ép-phen ở Pa-ri, thủ đô nước Pháp, được xây dựng năm 1889."
+  },
+  {
+   "id": "q:loai dong vat nao lon nhat the gioi",
+   "q": "Loài động vật nào lớn nhất thế giới?",
+   "a": "Cá voi xanh là loài động vật lớn nhất từng sống trên Trái Đất."
+  },
+  {
+   "id": "q:loai dong vat nao chay nhanh nhat",
+   "q": "Loài động vật nào chạy nhanh nhất?",
+   "a": "Báo săn là loài động vật trên cạn chạy nhanh nhất, có thể đạt khoảng 100 ki-lô-mét mỗi giờ trong quãng ngắn."
+  },
+  {
+   "id": "q:loai chim nao lon nhat",
+   "q": "Loài chim nào lớn nhất?",
+   "a": "Đà điểu là loài chim lớn nhất, chạy rất nhanh nhưng không bay được."
+  },
+  {
+   "id": "q:tet nguyen dan la gi",
+   "q": "Tết Nguyên đán là gì?",
+   "a": "Tết Nguyên đán là Tết cổ truyền lớn nhất của người Việt, bắt đầu từ ngày mùng 1 tháng Giêng âm lịch."
+  },
+  {
+   "id": "q:tet trung thu la ngay nao",
+   "q": "Tết Trung thu là ngày nào?",
+   "a": "Tết Trung thu là ngày rằm tháng Tám âm lịch, là Tết của thiếu nhi, có rước đèn và phá cỗ."
+  },
+  {
+   "id": "q:muoi hai con giap la gi",
+   "q": "Mười hai con giáp là gì?",
+   "a": "Mười hai con giáp gồm: Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi."
+  },
+  {
+   "id": "q:nam 2026 la nam con gi",
+   "q": "Năm 2026 là năm con gì?",
+   "a": "Năm 2026 là năm Bính Ngọ, tức năm con ngựa."
+  },
+  {
+   "id": "q:nam 2027 la nam con gi",
+   "q": "Năm 2027 là năm con gì?",
+   "a": "Năm 2027 là năm Đinh Mùi, tức năm con dê."
+  }
+ ]
+}
