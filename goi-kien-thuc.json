@@ -1,8 +1,8 @@
 {
  "mimiPack": 1,
  "ten": "Kiến thức của thầy Nguyễn Chí Dũng",
- "ver": 1,
- "ngay": "2026-12-27",
+ "ver": 2,
+ "ngay": "2026-12-28",
  "tacgia": "Nguyễn Chí Dũng – Trường THCS và THPT An Thạnh 3",
  "items": [
   {
@@ -1924,6 +1924,1441 @@
    "id": "q:nam 2027 la nam con gi",
    "q": "Năm 2027 là năm con gì?",
    "a": "Năm 2027 là năm Đinh Mùi, tức năm con dê."
+  },
+  {
+   "id": "t10-b1-1",
+   "q": "Mệnh đề là gì?; Thế nào là mệnh đề toán học",
+   "a": "Mệnh đề là một câu khẳng định đúng hoặc sai. Một mệnh đề không thể vừa đúng vừa sai. Mệnh đề toán học là mệnh đề khẳng định một sự kiện trong toán học. (Toán 10 Kết nối tri thức, Bài 1. Mệnh đề.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b1-2",
+   "q": "Mệnh đề chứa biến là gì?",
+   "a": "Mệnh đề chứa biến là câu chứa biến, chưa khẳng định được đúng hay sai, nhưng với mỗi giá trị của biến thì trở thành một mệnh đề. Ví dụ: n chia hết cho 3, với n là số tự nhiên. (Toán 10 Kết nối tri thức, Bài 1. Mệnh đề.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b1-3",
+   "q": "Mệnh đề phủ định là gì?; Phủ định của mệnh đề",
+   "a": "Phủ định của mệnh đề P, kí hiệu P gạch trên, là mệnh đề đúng khi P sai và sai khi P đúng. Ví dụ: phủ định của 'số 6 chia hết cho 4' là 'số 6 không chia hết cho 4'. (Toán 10 Kết nối tri thức, Bài 1. Mệnh đề.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b1-4",
+   "q": "Mệnh đề kéo theo là gì?; Mệnh đề đảo là gì",
+   "a": "Mệnh đề 'Nếu P thì Q' gọi là mệnh đề kéo theo, kí hiệu P suy ra Q; nó chỉ sai khi P đúng và Q sai. Mệnh đề 'Nếu Q thì P' gọi là mệnh đề đảo của mệnh đề P suy ra Q. (Toán 10 Kết nối tri thức, Bài 1. Mệnh đề.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b1-5",
+   "q": "Mệnh đề tương đương là gì?; Điều kiện cần và đủ là gì",
+   "a": "Nếu cả hai mệnh đề P suy ra Q và Q suy ra P đều đúng thì P và Q tương đương, kí hiệu P tương đương Q. Khi đó ta nói P là điều kiện cần và đủ để có Q, hay P khi và chỉ khi Q. (Toán 10 Kết nối tri thức, Bài 1. Mệnh đề.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b1-6",
+   "q": "Kí hiệu với mọi và tồn tại?; Phủ định của mệnh đề với mọi",
+   "a": "Kí hiệu ∀ đọc là 'với mọi', kí hiệu ∃ đọc là 'tồn tại'. Phủ định của 'với mọi x thuộc X, P(x)' là 'tồn tại x thuộc X, P(x) sai'; phủ định của 'tồn tại x thuộc X, P(x)' là 'với mọi x thuộc X, P(x) sai'. (Toán 10 Kết nối tri thức, Bài 1. Mệnh đề.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b2-1",
+   "q": "Tập con là gì?; A là tập con của B khi nào",
+   "a": "Tập A là tập con của tập B, kí hiệu A ⊂ B, nếu mọi phần tử của A đều là phần tử của B. Tập rỗng là tập con của mọi tập hợp; mỗi tập hợp là tập con của chính nó. (Toán 10 Kết nối tri thức, Bài 2. Tập hợp và các phép toán trên tập hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b2-2",
+   "q": "Hai tập hợp bằng nhau khi nào?",
+   "a": "Hai tập hợp A và B bằng nhau, kí hiệu A = B, nếu A ⊂ B và B ⊂ A, tức là chúng có cùng các phần tử. (Toán 10 Kết nối tri thức, Bài 2. Tập hợp và các phép toán trên tập hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b2-3",
+   "q": "Giao của hai tập hợp là gì?; Hợp của hai tập hợp là gì",
+   "a": "Giao của A và B, kí hiệu A ∩ B, gồm các phần tử thuộc cả A và B. Hợp của A và B, kí hiệu A ∪ B, gồm các phần tử thuộc A hoặc thuộc B. (Toán 10 Kết nối tri thức, Bài 2. Tập hợp và các phép toán trên tập hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b2-4",
+   "q": "Hiệu của hai tập hợp là gì?; Phần bù là gì",
+   "a": "Hiệu A \\ B gồm các phần tử thuộc A nhưng không thuộc B. Nếu B là tập con của A thì A \\ B gọi là phần bù của B trong A, kí hiệu C_A B. (Toán 10 Kết nối tri thức, Bài 2. Tập hợp và các phép toán trên tập hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b2-5",
+   "q": "Các tập con thường dùng của tập số thực?; Khoảng đoạn nửa khoảng là gì",
+   "a": "Khoảng (a; b) gồm các số x với a < x < b. Đoạn [a; b] gồm các số x với a ≤ x ≤ b. Nửa khoảng [a; b) gồm a ≤ x < b, nửa khoảng (a; b] gồm a < x ≤ b. Ngoài ra có (a; +∞), [a; +∞), (−∞; b), (−∞; b]. (Toán 10 Kết nối tri thức, Bài 2. Tập hợp và các phép toán trên tập hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b2-6",
+   "q": "Tập hợp có n phần tử có bao nhiêu tập con?",
+   "a": "Một tập hợp có n phần tử thì có 2 mũ n tập con, kể cả tập rỗng và chính nó. Ví dụ tập có 3 phần tử có 8 tập con. (Toán 10 Kết nối tri thức, Bài 2. Tập hợp và các phép toán trên tập hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b3-1",
+   "q": "Bất phương trình bậc nhất hai ẩn là gì?",
+   "a": "Bất phương trình bậc nhất hai ẩn x, y có dạng ax + by + c < 0 (hoặc > 0, ≤ 0, ≥ 0), trong đó a, b không đồng thời bằng 0. Mỗi cặp (x0; y0) thỏa mãn gọi là một nghiệm. (Toán 10 Kết nối tri thức, Bài 3. Bất phương trình bậc nhất hai ẩn.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b3-2",
+   "q": "Cách biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn?",
+   "a": "Bước 1: vẽ đường thẳng ax + by + c = 0. Bước 2: lấy một điểm không nằm trên đường thẳng, thường là gốc O, thay vào biểu thức. Bước 3: nếu thỏa mãn thì nửa mặt phẳng chứa điểm đó là miền nghiệm, nếu không thì lấy nửa mặt phẳng còn lại. Với dấu < hoặc > thì bỏ đường thẳng bờ. (Toán 10 Kết nối tri thức, Bài 3. Bất phương trình bậc nhất hai ẩn.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b4-1",
+   "q": "Hệ bất phương trình bậc nhất hai ẩn là gì?; Miền nghiệm của hệ",
+   "a": "Hệ bất phương trình bậc nhất hai ẩn gồm một số bất phương trình bậc nhất hai ẩn. Miền nghiệm của hệ là phần giao các miền nghiệm của từng bất phương trình. (Toán 10 Kết nối tri thức, Bài 4. Hệ bất phương trình bậc nhất hai ẩn.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b4-2",
+   "q": "Tìm giá trị lớn nhất nhỏ nhất của F = ax + by trên miền đa giác?",
+   "a": "Giá trị lớn nhất và nhỏ nhất của biểu thức F(x; y) = ax + by trên miền nghiệm là một đa giác đạt được tại các đỉnh của đa giác đó. Ta tính F tại các đỉnh rồi so sánh. (Toán 10 Kết nối tri thức, Bài 4. Hệ bất phương trình bậc nhất hai ẩn.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b5-1",
+   "q": "Giá trị lượng giác của góc từ 0 đến 180 độ?; Định nghĩa sin cos của góc trên nửa đường tròn đơn vị",
+   "a": "Lấy điểm M(x0; y0) trên nửa đường tròn đơn vị sao cho góc xOM bằng α. Khi đó sin α = y0, cos α = x0, tan α = y0/x0 (với x0 khác 0), cot α = x0/y0 (với y0 khác 0). (Toán 10 Kết nối tri thức, Bài 5. Giá trị lượng giác của một góc từ 0 đến 180 độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b5-2",
+   "q": "Giá trị lượng giác của hai góc bù nhau?; Sin 180 trừ alpha",
+   "a": "Với hai góc bù nhau: sin(180° − α) = sin α, cos(180° − α) = −cos α, tan(180° − α) = −tan α, cot(180° − α) = −cot α. (Toán 10 Kết nối tri thức, Bài 5. Giá trị lượng giác của một góc từ 0 đến 180 độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b5-3",
+   "q": "Giá trị lượng giác của hai góc phụ nhau?; Sin 90 trừ alpha",
+   "a": "Với hai góc phụ nhau: sin(90° − α) = cos α, cos(90° − α) = sin α, tan(90° − α) = cot α, cot(90° − α) = tan α. (Toán 10 Kết nối tri thức, Bài 5. Giá trị lượng giác của một góc từ 0 đến 180 độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b5-4",
+   "q": "Giá trị lượng giác của các góc đặc biệt 30 45 60 độ?",
+   "a": "sin 30° = 1/2, cos 30° = √3/2; sin 45° = cos 45° = √2/2; sin 60° = √3/2, cos 60° = 1/2. tan 30° = √3/3, tan 45° = 1, tan 60° = √3. sin 90° = 1, cos 90° = 0; sin 0° = 0, cos 0° = 1; cos 180° = −1. (Toán 10 Kết nối tri thức, Bài 5. Giá trị lượng giác của một góc từ 0 đến 180 độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b5-5",
+   "q": "Hệ thức cơ bản giữa các giá trị lượng giác?",
+   "a": "sin²α + cos²α = 1; tan α = sin α / cos α; cot α = cos α / sin α; tan α · cot α = 1; 1 + tan²α = 1/cos²α; 1 + cot²α = 1/sin²α. (Toán 10 Kết nối tri thức, Bài 5. Giá trị lượng giác của một góc từ 0 đến 180 độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b6-1",
+   "q": "Định lí côsin?; Định lý cosin trong tam giác",
+   "a": "Trong tam giác ABC với BC = a, CA = b, AB = c: a² = b² + c² − 2bc·cos A; b² = a² + c² − 2ac·cos B; c² = a² + b² − 2ab·cos C. (Toán 10 Kết nối tri thức, Bài 6. Hệ thức lượng trong tam giác.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b6-2",
+   "q": "Định lí sin?; Định lý sin trong tam giác",
+   "a": "Trong tam giác ABC: a/sin A = b/sin B = c/sin C = 2R, với R là bán kính đường tròn ngoại tiếp tam giác. (Toán 10 Kết nối tri thức, Bài 6. Hệ thức lượng trong tam giác.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b6-3",
+   "q": "Công thức tính diện tích tam giác?; Diện tích tam giác theo sin",
+   "a": "S = (1/2)·a·h_a = (1/2)·bc·sin A = (1/2)·ac·sin B = (1/2)·ab·sin C = abc/(4R) = pr, với p là nửa chu vi, r là bán kính đường tròn nội tiếp. (Toán 10 Kết nối tri thức, Bài 6. Hệ thức lượng trong tam giác.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b6-4",
+   "q": "Công thức Heron?; Công thức hê rông",
+   "a": "Diện tích tam giác theo công thức Heron: S = √(p(p − a)(p − b)(p − c)), với p = (a + b + c)/2 là nửa chu vi. (Toán 10 Kết nối tri thức, Bài 6. Hệ thức lượng trong tam giác.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b6-5",
+   "q": "Giải một tam giác nghĩa là làm gì?",
+   "a": "Giải tam giác là tìm các cạnh và các góc còn lại của tam giác khi biết một số yếu tố, thường là ba yếu tố trong đó có ít nhất một cạnh. Ta dùng định lí côsin, định lí sin và tổng ba góc bằng 180°. (Toán 10 Kết nối tri thức, Bài 6. Hệ thức lượng trong tam giác.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b7-1",
+   "q": "Vectơ là gì?; Vecto là gì",
+   "a": "Vectơ là một đoạn thẳng có hướng, nghĩa là đã chỉ rõ điểm đầu và điểm cuối. Vectơ có điểm đầu A, điểm cuối B kí hiệu là vectơ AB. Độ dài vectơ AB là độ dài đoạn AB. (Toán 10 Kết nối tri thức, Bài 7. Các khái niệm mở đầu.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b7-2",
+   "q": "Hai vectơ cùng phương cùng hướng là gì?; Hai vectơ bằng nhau khi nào",
+   "a": "Hai vectơ cùng phương nếu giá của chúng song song hoặc trùng nhau. Hai vectơ cùng phương thì cùng hướng hoặc ngược hướng. Hai vectơ bằng nhau nếu chúng cùng hướng và cùng độ dài. (Toán 10 Kết nối tri thức, Bài 7. Các khái niệm mở đầu.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b7-3",
+   "q": "Vectơ 0 là gì?; Vectơ có điểm đầu và điểm cuối trùng nhau; Vectơ không là gì",
+   "a": "Vectơ không là vectơ có điểm đầu và điểm cuối trùng nhau, kí hiệu vectơ 0, có độ dài bằng 0. Vectơ không cùng phương, cùng hướng với mọi vectơ. (Toán 10 Kết nối tri thức, Bài 7. Các khái niệm mở đầu.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b8-1",
+   "q": "Quy tắc ba điểm?; Quy tắc 3 điểm vectơ",
+   "a": "Với ba điểm A, B, C bất kì: vectơ AB + vectơ BC = vectơ AC. Với phép trừ: vectơ OB − vectơ OA = vectơ AB. (Toán 10 Kết nối tri thức, Bài 8. Tổng và hiệu của hai vectơ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b8-2",
+   "q": "Quy tắc hình bình hành?",
+   "a": "Nếu ABCD là hình bình hành thì vectơ AB + vectơ AD = vectơ AC. (Toán 10 Kết nối tri thức, Bài 8. Tổng và hiệu của hai vectơ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b8-3",
+   "q": "Tính chất trung điểm và trọng tâm bằng vectơ?",
+   "a": "I là trung điểm AB khi và chỉ khi vectơ IA + vectơ IB = vectơ 0. G là trọng tâm tam giác ABC khi và chỉ khi vectơ GA + vectơ GB + vectơ GC = vectơ 0. (Toán 10 Kết nối tri thức, Bài 8. Tổng và hiệu của hai vectơ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b9-1",
+   "q": "Tích của một vectơ với một số là gì?",
+   "a": "Tích của số k khác 0 với vectơ a khác vectơ 0 là vectơ ka, cùng hướng với a nếu k > 0, ngược hướng nếu k < 0, và có độ dài bằng |k| nhân độ dài vectơ a. (Toán 10 Kết nối tri thức, Bài 9. Tích của một vectơ với một số.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b9-2",
+   "q": "Điều kiện để hai vectơ cùng phương?; Ba điểm thẳng hàng khi nào",
+   "a": "Vectơ b cùng phương với vectơ a khác 0 khi và chỉ khi có số k sao cho b = k·a. Ba điểm phân biệt A, B, C thẳng hàng khi và chỉ khi có số k khác 0 sao cho vectơ AB = k·vectơ AC. (Toán 10 Kết nối tri thức, Bài 9. Tích của một vectơ với một số.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b9-3",
+   "q": "Công thức trung điểm trọng tâm với điểm M bất kì?",
+   "a": "Nếu I là trung điểm AB thì với mọi điểm M: vectơ MA + vectơ MB = 2·vectơ MI. Nếu G là trọng tâm tam giác ABC thì vectơ MA + vectơ MB + vectơ MC = 3·vectơ MG. (Toán 10 Kết nối tri thức, Bài 9. Tích của một vectơ với một số.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b10-1",
+   "q": "Tọa độ của vectơ?; Tọa độ vectơ AB",
+   "a": "Nếu A(xA; yA), B(xB; yB) thì vectơ AB = (xB − xA; yB − yA), và độ dài AB = √((xB − xA)² + (yB − yA)²). (Toán 10 Kết nối tri thức, Bài 10. Vectơ trong mặt phẳng tọa độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b10-2",
+   "q": "Tọa độ trung điểm?; Tọa độ trọng tâm tam giác",
+   "a": "Trung điểm I của AB có tọa độ ((xA + xB)/2; (yA + yB)/2). Trọng tâm G của tam giác ABC có tọa độ ((xA + xB + xC)/3; (yA + yB + yC)/3). (Toán 10 Kết nối tri thức, Bài 10. Vectơ trong mặt phẳng tọa độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b10-3",
+   "q": "Biểu thức tọa độ các phép toán vectơ?",
+   "a": "Với u = (x; y), v = (x'; y'): u + v = (x + x'; y + y'), u − v = (x − x'; y − y'), k·u = (kx; ky). Hai vectơ bằng nhau khi x = x' và y = y'. (Toán 10 Kết nối tri thức, Bài 10. Vectơ trong mặt phẳng tọa độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b11-1",
+   "q": "Tích vô hướng của hai vectơ là gì?; Công thức tích vô hướng",
+   "a": "Tích vô hướng của hai vectơ a và b là a·b = |a|·|b|·cos(a, b). Theo tọa độ: nếu a = (x; y), b = (x'; y') thì a·b = xx' + yy'. (Toán 10 Kết nối tri thức, Bài 11. Tích vô hướng của hai vectơ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b11-2",
+   "q": "Góc giữa hai vectơ?; Công thức tính cos góc giữa hai vectơ",
+   "a": "cos(a, b) = (a·b)/(|a|·|b|) = (xx' + yy')/(√(x² + y²)·√(x'² + y'²)). Hai vectơ vuông góc khi và chỉ khi tích vô hướng bằng 0, tức xx' + yy' = 0. (Toán 10 Kết nối tri thức, Bài 11. Tích vô hướng của hai vectơ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b12-1",
+   "q": "Sai số tuyệt đối là gì?; Sai số tương đối là gì",
+   "a": "Nếu a là số gần đúng của số đúng ā thì sai số tuyệt đối Δa = |ā − a|. Sai số tương đối δa = Δa/|a|, thường viết dưới dạng phần trăm; sai số tương đối càng nhỏ thì phép đo càng chính xác. (Toán 10 Kết nối tri thức, Bài 12. Số gần đúng và sai số.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b12-2",
+   "q": "Độ chính xác của số gần đúng?; Quy tắc làm tròn số gần đúng",
+   "a": "Nếu Δa ≤ d thì d gọi là độ chính xác của số gần đúng a, viết ā = a ± d. Khi làm tròn, ta làm tròn đến hàng lớn hơn một đơn vị so với hàng của chữ số khác 0 đầu tiên bên trái của d. (Toán 10 Kết nối tri thức, Bài 12. Số gần đúng và sai số.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b13-1",
+   "q": "Số trung bình của mẫu số liệu?; Trung bình cộng",
+   "a": "Số trung bình của mẫu số liệu x1, x2, …, xn là x̄ = (x1 + x2 + … + xn)/n. Nếu số liệu cho dạng bảng tần số thì x̄ = (n1x1 + n2x2 + … + nkxk)/n. (Toán 10 Kết nối tri thức, Bài 13. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b13-2",
+   "q": "Trung vị là gì?; Cách tìm trung vị",
+   "a": "Sắp xếp mẫu số liệu theo thứ tự không giảm. Nếu n lẻ, trung vị là số ở vị trí chính giữa. Nếu n chẵn, trung vị là trung bình cộng của hai số ở giữa. (Toán 10 Kết nối tri thức, Bài 13. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b13-3",
+   "q": "Tứ phân vị là gì?; Cách tìm tứ phân vị",
+   "a": "Ba điểm tứ phân vị chia mẫu đã sắp xếp thành bốn phần, mỗi phần chứa khoảng 25% số liệu. Q2 là trung vị của cả mẫu; Q1 là trung vị của nửa dưới, Q3 là trung vị của nửa trên (không tính Q2 khi n lẻ). (Toán 10 Kết nối tri thức, Bài 13. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b13-4",
+   "q": "Mốt là gì?; Mốt của mẫu số liệu",
+   "a": "Mốt của mẫu số liệu là giá trị xuất hiện với tần số lớn nhất. Một mẫu có thể có một hoặc nhiều mốt. (Toán 10 Kết nối tri thức, Bài 13. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b14-1",
+   "q": "Khoảng biến thiên và khoảng tứ phân vị là gì?",
+   "a": "Khoảng biến thiên R là hiệu giữa giá trị lớn nhất và nhỏ nhất của mẫu số liệu. Khoảng tứ phân vị ΔQ = Q3 − Q1, đo độ phân tán của nửa giữa mẫu số liệu. (Toán 10 Kết nối tri thức, Bài 14. Các số đặc trưng đo độ phân tán.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b14-2",
+   "q": "Phương sai và độ lệch chuẩn của mẫu số liệu không ghép nhóm?",
+   "a": "Phương sai s² = [(x1 − x̄)² + … + (xn − x̄)²]/n, cũng bằng trung bình các bình phương trừ bình phương trung bình. Độ lệch chuẩn s = √(s²). Phương sai, độ lệch chuẩn càng lớn thì số liệu càng phân tán. (Toán 10 Kết nối tri thức, Bài 14. Các số đặc trưng đo độ phân tán.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b14-3",
+   "q": "Giá trị ngoại lệ là gì?; Giá trị bất thường",
+   "a": "Giá trị x gọi là ngoại lệ nếu x > Q3 + 1,5·ΔQ hoặc x < Q1 − 1,5·ΔQ, với ΔQ là khoảng tứ phân vị. (Toán 10 Kết nối tri thức, Bài 14. Các số đặc trưng đo độ phân tán.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b15-1",
+   "q": "Hàm số là gì?; Tập xác định tập giá trị của hàm số",
+   "a": "Nếu với mỗi x thuộc tập D có duy nhất một giá trị y tương ứng thì ta có hàm số y = f(x); D là tập xác định. Tập giá trị là tập tất cả các giá trị f(x) với x thuộc D. (Toán 10 Kết nối tri thức, Bài 15. Hàm số.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b15-2",
+   "q": "Hàm số đồng biến nghịch biến là gì?",
+   "a": "Hàm số y = f(x) đồng biến trên khoảng K nếu với x1 < x2 thuộc K thì f(x1) < f(x2); nghịch biến trên K nếu x1 < x2 thì f(x1) > f(x2). Đồ thị hàm đồng biến đi lên từ trái sang phải, hàm nghịch biến đi xuống. (Toán 10 Kết nối tri thức, Bài 15. Hàm số.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b16-1",
+   "q": "Hàm số bậc hai là gì?; Đồ thị hàm số bậc hai",
+   "a": "Hàm số bậc hai có dạng y = ax² + bx + c với a khác 0. Đồ thị là một parabol có đỉnh I(−b/(2a); −Δ/(4a)), trục đối xứng x = −b/(2a); bề lõm quay lên nếu a > 0, quay xuống nếu a < 0. (Toán 10 Kết nối tri thức, Bài 16. Hàm số bậc hai.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b16-2",
+   "q": "Sự biến thiên của hàm số bậc hai?",
+   "a": "Nếu a > 0: hàm số nghịch biến trên (−∞; −b/(2a)), đồng biến trên (−b/(2a); +∞), đạt giá trị nhỏ nhất −Δ/(4a). Nếu a < 0: đồng biến trên (−∞; −b/(2a)), nghịch biến trên (−b/(2a); +∞), đạt giá trị lớn nhất −Δ/(4a). (Toán 10 Kết nối tri thức, Bài 16. Hàm số bậc hai.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b17-1",
+   "q": "Định lí về dấu của tam thức bậc hai?; Xét dấu tam thức bậc hai",
+   "a": "Cho f(x) = ax² + bx + c, a khác 0, Δ = b² − 4ac. Nếu Δ < 0 thì f(x) cùng dấu với a với mọi x. Nếu Δ = 0 thì f(x) cùng dấu với a với mọi x khác −b/(2a). Nếu Δ > 0, f(x) có hai nghiệm x1 < x2: f(x) cùng dấu a ở ngoài khoảng hai nghiệm, trái dấu a ở trong khoảng (x1; x2). Mẹo nhớ: trong trái, ngoài cùng. (Toán 10 Kết nối tri thức, Bài 17. Dấu của tam thức bậc hai.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b17-2",
+   "q": "Bất phương trình bậc hai một ẩn?; Cách giải bất phương trình bậc hai",
+   "a": "Bất phương trình bậc hai có dạng ax² + bx + c > 0 (hoặc <, ≥, ≤). Cách giải: tìm nghiệm của tam thức, xét dấu theo định lí dấu tam thức bậc hai, rồi chọn các khoảng thỏa mãn. (Toán 10 Kết nối tri thức, Bài 17. Dấu của tam thức bậc hai.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b18-1",
+   "q": "Cách giải phương trình căn bậc hai của f(x) bằng căn của g(x)?",
+   "a": "Giải √f(x) = √g(x): bình phương hai vế được f(x) = g(x), giải ra nghiệm rồi thử lại, chỉ nhận nghiệm làm f(x) và g(x) không âm. (Toán 10 Kết nối tri thức, Bài 18. Phương trình quy về phương trình bậc hai.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b18-2",
+   "q": "Cách giải phương trình căn f(x) bằng g(x)?",
+   "a": "Giải √f(x) = g(x): bình phương hai vế được f(x) = [g(x)]², giải ra nghiệm rồi thử lại, chỉ nhận nghiệm thỏa mãn g(x) ≥ 0 và phương trình ban đầu. (Toán 10 Kết nối tri thức, Bài 18. Phương trình quy về phương trình bậc hai.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b19-1",
+   "q": "Vectơ chỉ phương và vectơ pháp tuyến của đường thẳng?",
+   "a": "Vectơ u khác 0 có giá song song hoặc trùng với đường thẳng Δ là vectơ chỉ phương của Δ. Vectơ n khác 0 có giá vuông góc với Δ là vectơ pháp tuyến. Nếu n = (a; b) là pháp tuyến thì u = (−b; a) là chỉ phương. (Toán 10 Kết nối tri thức, Bài 19. Phương trình đường thẳng.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b19-2",
+   "q": "Phương trình tổng quát của đường thẳng?",
+   "a": "Đường thẳng đi qua M(x0; y0) và có vectơ pháp tuyến n = (a; b) có phương trình a(x − x0) + b(y − y0) = 0, đưa về dạng tổng quát ax + by + c = 0 với a, b không đồng thời bằng 0. (Toán 10 Kết nối tri thức, Bài 19. Phương trình đường thẳng.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b19-3",
+   "q": "Phương trình tham số của đường thẳng?",
+   "a": "Đường thẳng đi qua M(x0; y0) và có vectơ chỉ phương u = (a; b) có phương trình tham số: x = x0 + at, y = y0 + bt, với t là tham số. (Toán 10 Kết nối tri thức, Bài 19. Phương trình đường thẳng.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b20-1",
+   "q": "Công thức tính khoảng cách từ một điểm đến một đường thẳng?",
+   "a": "Khoảng cách từ M(x0; y0) đến đường thẳng ax + by + c = 0 là d = |a·x0 + b·y0 + c| / √(a² + b²). (Toán 10 Kết nối tri thức, Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b20-2",
+   "q": "Công thức tính góc giữa hai đường thẳng?",
+   "a": "Nếu hai đường thẳng có vectơ pháp tuyến n1 = (a1; b1) và n2 = (a2; b2) thì cos của góc giữa chúng bằng |a1a2 + b1b2| / (√(a1² + b1²)·√(a2² + b2²)). Góc giữa hai đường thẳng nằm trong đoạn từ 0° đến 90°. (Toán 10 Kết nối tri thức, Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b20-3",
+   "q": "Vị trí tương đối của hai đường thẳng trong mặt phẳng?",
+   "a": "Hai đường thẳng có thể cắt nhau, song song hoặc trùng nhau. Ta xét số nghiệm của hệ hai phương trình: một nghiệm thì cắt nhau, vô nghiệm thì song song, vô số nghiệm thì trùng nhau. Hai đường thẳng vuông góc khi tích vô hướng hai vectơ pháp tuyến bằng 0. (Toán 10 Kết nối tri thức, Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b21-1",
+   "q": "Phương trình đường tròn?; Phương trình đường tròn tâm I bán kính R",
+   "a": "Đường tròn tâm I(a; b), bán kính R có phương trình (x − a)² + (y − b)² = R². Phương trình x² + y² − 2ax − 2by + c = 0 là phương trình đường tròn khi a² + b² − c > 0, khi đó tâm I(a; b), bán kính R = √(a² + b² − c). (Toán 10 Kết nối tri thức, Bài 21. Đường tròn trong mặt phẳng tọa độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b21-2",
+   "q": "Phương trình tiếp tuyến của đường tròn tại một điểm?",
+   "a": "Tiếp tuyến của đường tròn tâm I(a; b) tại điểm M(x0; y0) trên đường tròn có phương trình (x0 − a)(x − x0) + (y0 − b)(y − y0) = 0. (Toán 10 Kết nối tri thức, Bài 21. Đường tròn trong mặt phẳng tọa độ.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b22-1",
+   "q": "Elip là gì?; Phương trình chính tắc của elip",
+   "a": "Elip là tập hợp các điểm M sao cho MF1 + MF2 = 2a, với F1, F2 là hai tiêu điểm, F1F2 = 2c và a > c > 0. Phương trình chính tắc: x²/a² + y²/b² = 1, với b² = a² − c². (Toán 10 Kết nối tri thức, Bài 22. Ba đường conic.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b22-2",
+   "q": "Hypebol là gì?; Phương trình chính tắc của hypebol",
+   "a": "Hypebol là tập hợp các điểm M sao cho |MF1 − MF2| = 2a, với F1F2 = 2c và c > a > 0. Phương trình chính tắc: x²/a² − y²/b² = 1, với b² = c² − a². (Toán 10 Kết nối tri thức, Bài 22. Ba đường conic.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b22-3",
+   "q": "Parabol là gì?; Phương trình chính tắc của parabol",
+   "a": "Parabol là tập hợp các điểm M cách đều tiêu điểm F và đường chuẩn Δ. Phương trình chính tắc: y² = 2px với p > 0; tiêu điểm F(p/2; 0), đường chuẩn x = −p/2. (Toán 10 Kết nối tri thức, Bài 22. Ba đường conic.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b23-1",
+   "q": "Quy tắc cộng là gì?",
+   "a": "Nếu một công việc có thể thực hiện theo một trong hai phương án, phương án thứ nhất có m cách, phương án thứ hai có n cách và không trùng nhau, thì có m + n cách thực hiện công việc đó. (Toán 10 Kết nối tri thức, Bài 23. Quy tắc đếm.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b23-2",
+   "q": "Quy tắc nhân là gì?",
+   "a": "Nếu một công việc phải qua hai công đoạn liên tiếp, công đoạn thứ nhất có m cách, ứng với mỗi cách đó công đoạn thứ hai có n cách, thì có m·n cách thực hiện công việc. (Toán 10 Kết nối tri thức, Bài 23. Quy tắc đếm.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b24-1",
+   "q": "Hoán vị là gì?; Số hoán vị của n phần tử",
+   "a": "Mỗi cách sắp xếp n phần tử theo một thứ tự là một hoán vị. Số hoán vị của n phần tử là Pn = n! = n·(n − 1)·…·2·1. Quy ước 0! = 1. (Toán 10 Kết nối tri thức, Bài 24. Hoán vị, chỉnh hợp và tổ hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b24-2",
+   "q": "Chỉnh hợp là gì?; Công thức chỉnh hợp",
+   "a": "Mỗi cách chọn k phần tử từ n phần tử và sắp xếp theo thứ tự là một chỉnh hợp chập k của n. Số chỉnh hợp: A(n, k) = n!/(n − k)! với 1 ≤ k ≤ n. (Toán 10 Kết nối tri thức, Bài 24. Hoán vị, chỉnh hợp và tổ hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b24-3",
+   "q": "Tổ hợp là gì?; Công thức tổ hợp",
+   "a": "Mỗi tập con gồm k phần tử của tập n phần tử là một tổ hợp chập k của n (không quan tâm thứ tự). Số tổ hợp: C(n, k) = n!/(k!·(n − k)!). Tính chất: C(n, k) = C(n, n − k). (Toán 10 Kết nối tri thức, Bài 24. Hoán vị, chỉnh hợp và tổ hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b24-4",
+   "q": "Khi nào dùng chỉnh hợp khi nào dùng tổ hợp?",
+   "a": "Chọn ra k phần tử mà thứ tự có ý nghĩa (xếp chỗ, chia vai trò khác nhau) thì dùng chỉnh hợp. Chọn ra k phần tử mà thứ tự không quan trọng (chọn nhóm, chọn đội) thì dùng tổ hợp. (Toán 10 Kết nối tri thức, Bài 24. Hoán vị, chỉnh hợp và tổ hợp.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b25-1",
+   "q": "Nhị thức Newton?; Khai triển a cộng b mũ 4",
+   "a": "(a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴. (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵. Các hệ số lần lượt là C(n, 0), C(n, 1), …, C(n, n). (Toán 10 Kết nối tri thức, Bài 25. Nhị thức Newton.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b26-1",
+   "q": "Không gian mẫu là gì?; Biến cố là gì",
+   "a": "Phép thử ngẫu nhiên là phép thử mà ta không đoán trước được kết quả. Tập hợp tất cả các kết quả có thể xảy ra gọi là không gian mẫu, kí hiệu Ω. Mỗi tập con của không gian mẫu là một biến cố. (Toán 10 Kết nối tri thức, Bài 26. Biến cố và định nghĩa cổ điển của xác suất.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b26-2",
+   "q": "Định nghĩa cổ điển của xác suất?; Công thức tính xác suất",
+   "a": "Nếu các kết quả của phép thử đồng khả năng thì xác suất của biến cố A là P(A) = n(A)/n(Ω), với n(A) là số kết quả thuận lợi cho A, n(Ω) là số phần tử của không gian mẫu. Luôn có 0 ≤ P(A) ≤ 1. (Toán 10 Kết nối tri thức, Bài 26. Biến cố và định nghĩa cổ điển của xác suất.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b26-3",
+   "q": "Biến cố đối là gì?; Xác suất của biến cố đối",
+   "a": "Biến cố đối của A, kí hiệu Ā, là biến cố 'A không xảy ra'. Ta có P(Ā) = 1 − P(A). (Toán 10 Kết nối tri thức, Bài 26. Biến cố và định nghĩa cổ điển của xác suất.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t10-b27-1",
+   "q": "Cách tính xác suất bằng sơ đồ hình cây?",
+   "a": "Với phép thử gồm nhiều giai đoạn, ta vẽ sơ đồ hình cây để liệt kê đủ các kết quả, đếm số kết quả của không gian mẫu và số kết quả thuận lợi, rồi dùng công thức P(A) = n(A)/n(Ω). (Toán 10 Kết nối tri thức, Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển.)",
+   "mon": "Toán",
+   "lop": "10"
+  },
+  {
+   "id": "t11-b1-1",
+   "q": "Đơn vị radian?; Đổi độ sang radian",
+   "a": "Góc 180° bằng π radian. Đổi độ sang radian: α (rad) = a·π/180; đổi radian sang độ: a = α·180/π. Ví dụ 60° = π/3, 90° = π/2. (Toán 11 Kết nối tri thức, Bài 1. Giá trị lượng giác của góc lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b1-2",
+   "q": "Góc lượng giác là gì?; Số đo góc lượng giác",
+   "a": "Góc lượng giác (Ou, Ov) có tia đầu Ou, tia cuối Ov, quay theo chiều dương (ngược chiều kim đồng hồ) hoặc chiều âm. Nếu một góc có số đo α thì mọi góc cùng tia đầu, tia cuối có số đo α + k·2π (hay a° + k·360°), k là số nguyên. (Toán 11 Kết nối tri thức, Bài 1. Giá trị lượng giác của góc lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b1-3",
+   "q": "Đường tròn lượng giác là gì?; Dấu của các giá trị lượng giác",
+   "a": "Đường tròn lượng giác là đường tròn đơn vị tâm O, định hướng, gốc A(1; 0). Điểm M ứng với góc α có tọa độ (cos α; sin α). sin dương ở góc phần tư I và II; cos dương ở I và IV; tan, cot dương ở I và III. (Toán 11 Kết nối tri thức, Bài 1. Giá trị lượng giác của góc lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b1-4",
+   "q": "Giá trị lượng giác của các góc có liên quan đặc biệt?; Góc đối nhau góc hơn kém pi",
+   "a": "Góc đối: cos(−α) = cos α, sin(−α) = −sin α. Góc bù: sin(π − α) = sin α, cos(π − α) = −cos α. Góc hơn kém π: sin(π + α) = −sin α, cos(π + α) = −cos α, tan(π + α) = tan α. Góc phụ: sin(π/2 − α) = cos α. Mẹo: cos đối, sin bù, phụ chéo, hơn kém π tan cot. (Toán 11 Kết nối tri thức, Bài 1. Giá trị lượng giác của góc lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b2-1",
+   "q": "Công thức cộng lượng giác?",
+   "a": "cos(a ± b) = cos a·cos b ∓ sin a·sin b; sin(a ± b) = sin a·cos b ± cos a·sin b; tan(a ± b) = (tan a ± tan b)/(1 ∓ tan a·tan b). (Toán 11 Kết nối tri thức, Bài 2. Công thức lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b2-2",
+   "q": "Công thức nhân đôi?; Công thức hạ bậc",
+   "a": "sin 2a = 2 sin a·cos a; cos 2a = cos²a − sin²a = 2cos²a − 1 = 1 − 2sin²a; tan 2a = 2tan a/(1 − tan²a). Hạ bậc: cos²a = (1 + cos 2a)/2, sin²a = (1 − cos 2a)/2. (Toán 11 Kết nối tri thức, Bài 2. Công thức lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b2-3",
+   "q": "Công thức biến đổi tích thành tổng?",
+   "a": "cos a·cos b = (1/2)[cos(a − b) + cos(a + b)]; sin a·sin b = (1/2)[cos(a − b) − cos(a + b)]; sin a·cos b = (1/2)[sin(a − b) + sin(a + b)]. (Toán 11 Kết nối tri thức, Bài 2. Công thức lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b2-4",
+   "q": "Công thức biến đổi tổng thành tích?",
+   "a": "cos u + cos v = 2cos((u + v)/2)·cos((u − v)/2); cos u − cos v = −2sin((u + v)/2)·sin((u − v)/2); sin u + sin v = 2sin((u + v)/2)·cos((u − v)/2); sin u − sin v = 2cos((u + v)/2)·sin((u − v)/2). (Toán 11 Kết nối tri thức, Bài 2. Công thức lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b3-1",
+   "q": "Hàm số tuần hoàn là gì?; Chu kì của hàm số lượng giác",
+   "a": "Hàm số y = f(x) tuần hoàn nếu có số T khác 0 sao cho f(x + T) = f(x) với mọi x thuộc tập xác định; số T dương nhỏ nhất là chu kì. y = sin x và y = cos x có chu kì 2π; y = tan x và y = cot x có chu kì π. (Toán 11 Kết nối tri thức, Bài 3. Hàm số lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b3-2",
+   "q": "Tính chất hàm số y = sin x?; Hàm số sin",
+   "a": "y = sin x có tập xác định ℝ, tập giá trị [−1; 1], là hàm số lẻ, tuần hoàn chu kì 2π, đồng biến trên mỗi khoảng (−π/2 + k2π; π/2 + k2π), nghịch biến trên mỗi khoảng (π/2 + k2π; 3π/2 + k2π). (Toán 11 Kết nối tri thức, Bài 3. Hàm số lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b3-3",
+   "q": "Tính chất hàm số y = cos x?; Hàm số cosin",
+   "a": "y = cos x có tập xác định ℝ, tập giá trị [−1; 1], là hàm số chẵn, tuần hoàn chu kì 2π, đồng biến trên mỗi khoảng (−π + k2π; k2π), nghịch biến trên mỗi khoảng (k2π; π + k2π). (Toán 11 Kết nối tri thức, Bài 3. Hàm số lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b3-4",
+   "q": "Tính chất hàm số y = tan x và y = cot x?",
+   "a": "y = tan x xác định khi x ≠ π/2 + kπ, tập giá trị ℝ, là hàm số lẻ, chu kì π, đồng biến trên mỗi khoảng xác định. y = cot x xác định khi x ≠ kπ, tập giá trị ℝ, là hàm số lẻ, chu kì π, nghịch biến trên mỗi khoảng xác định. (Toán 11 Kết nối tri thức, Bài 3. Hàm số lượng giác.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b4-1",
+   "q": "Hai phương trình tương đương là gì?",
+   "a": "Hai phương trình gọi là tương đương nếu chúng có cùng tập nghiệm. (Toán 11 Kết nối tri thức, Bài 4. Phương trình lượng giác cơ bản.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b4-2",
+   "q": "Giải phương trình sin x = m?; Nghiệm phương trình sin x bằng m",
+   "a": "Nếu |m| > 1 thì phương trình vô nghiệm. Nếu |m| ≤ 1, gọi α là góc có sin α = m thì sin x = m ⇔ x = α + k2π hoặc x = π − α + k2π, k là số nguyên. (Toán 11 Kết nối tri thức, Bài 4. Phương trình lượng giác cơ bản.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b4-3",
+   "q": "Giải phương trình cos x = m?; Nghiệm phương trình cos x bằng m",
+   "a": "Nếu |m| > 1 thì phương trình vô nghiệm. Nếu |m| ≤ 1, gọi α là góc có cos α = m thì cos x = m ⇔ x = α + k2π hoặc x = −α + k2π, k là số nguyên. (Toán 11 Kết nối tri thức, Bài 4. Phương trình lượng giác cơ bản.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b4-4",
+   "q": "Giải phương trình tan x = m và cot x = m?",
+   "a": "tan x = m ⇔ x = α + kπ, với tan α = m (điều kiện x ≠ π/2 + kπ). cot x = m ⇔ x = α + kπ, với cot α = m (điều kiện x ≠ kπ). k là số nguyên. (Toán 11 Kết nối tri thức, Bài 4. Phương trình lượng giác cơ bản.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b4-5",
+   "q": "Các trường hợp đặc biệt của phương trình sin x cos x?",
+   "a": "sin x = 0 ⇔ x = kπ; sin x = 1 ⇔ x = π/2 + k2π; sin x = −1 ⇔ x = −π/2 + k2π. cos x = 0 ⇔ x = π/2 + kπ; cos x = 1 ⇔ x = k2π; cos x = −1 ⇔ x = π + k2π. (Toán 11 Kết nối tri thức, Bài 4. Phương trình lượng giác cơ bản.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b5-1",
+   "q": "Dãy số là gì?; Dãy số hữu hạn vô hạn",
+   "a": "Mỗi hàm số u xác định trên tập số nguyên dương ℕ* gọi là một dãy số vô hạn, viết (un), với un là số hạng tổng quát. Hàm số xác định trên tập {1; 2; …; m} gọi là dãy số hữu hạn, u1 là số hạng đầu, um là số hạng cuối. (Toán 11 Kết nối tri thức, Bài 5. Dãy số.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b5-2",
+   "q": "Dãy số tăng dãy số giảm?; Dãy số bị chặn",
+   "a": "Dãy (un) tăng nếu u(n+1) > un với mọi n; giảm nếu u(n+1) < un với mọi n. Dãy bị chặn trên nếu có M với un ≤ M mọi n; bị chặn dưới nếu có m với un ≥ m mọi n; bị chặn nếu vừa bị chặn trên vừa bị chặn dưới. (Toán 11 Kết nối tri thức, Bài 5. Dãy số.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b6-1",
+   "q": "Cấp số cộng là gì?; Công thức số hạng tổng quát cấp số cộng",
+   "a": "Cấp số cộng là dãy số mà kể từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng trước cộng với một số d không đổi gọi là công sai: u(n+1) = un + d. Số hạng tổng quát: un = u1 + (n − 1)d. (Toán 11 Kết nối tri thức, Bài 6. Cấp số cộng.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b6-2",
+   "q": "Tổng n số hạng đầu của cấp số cộng?",
+   "a": "Sn = n(u1 + un)/2 = n[2u1 + (n − 1)d]/2. Ngoài ra ba số hạng liên tiếp thỏa mãn uk = (u(k−1) + u(k+1))/2. (Toán 11 Kết nối tri thức, Bài 6. Cấp số cộng.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b7-1",
+   "q": "Cấp số nhân là gì?; Công thức số hạng tổng quát cấp số nhân",
+   "a": "Cấp số nhân là dãy số mà kể từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng trước nhân với một số q không đổi gọi là công bội: u(n+1) = un·q. Số hạng tổng quát: un = u1·q^(n−1). (Toán 11 Kết nối tri thức, Bài 7. Cấp số nhân.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b7-2",
+   "q": "Tổng n số hạng đầu của cấp số nhân?",
+   "a": "Nếu q ≠ 1 thì Sn = u1(1 − qⁿ)/(1 − q). Nếu q = 1 thì Sn = n·u1. Ba số hạng liên tiếp thỏa mãn uk² = u(k−1)·u(k+1). (Toán 11 Kết nối tri thức, Bài 7. Cấp số nhân.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b8-1",
+   "q": "Mẫu số liệu ghép nhóm là gì?",
+   "a": "Mẫu số liệu ghép nhóm là mẫu số liệu được cho dưới dạng bảng tần số của các nhóm số liệu. Mỗi nhóm là một nửa khoảng [a; b), a là đầu mút trái, b là đầu mút phải, độ dài nhóm là b − a, giá trị đại diện là (a + b)/2. (Toán 11 Kết nối tri thức, Bài 8. Mẫu số liệu ghép nhóm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b9-1",
+   "q": "Số trung bình của mẫu số liệu ghép nhóm?",
+   "a": "Số trung bình x̄ = (m1x1 + m2x2 + … + mkxk)/n, trong đó xi là giá trị đại diện (trung điểm) của nhóm thứ i, mi là tần số của nhóm i, n là cỡ mẫu. (Toán 11 Kết nối tri thức, Bài 9. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b9-2",
+   "q": "Trung vị của mẫu số liệu ghép nhóm?; Công thức trung vị ghép nhóm",
+   "a": "Gọi [up; up+1) là nhóm chứa trung vị (nhóm có tần số tích lũy đầu tiên lớn hơn hoặc bằng n/2). Khi đó Me = up + [(n/2 − (m1 + … + m(p−1)))/mp]·(up+1 − up). (Toán 11 Kết nối tri thức, Bài 9. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b9-3",
+   "q": "Tứ phân vị của mẫu số liệu ghép nhóm?",
+   "a": "Tứ phân vị thứ hai Q2 chính là trung vị. Q1 tìm như trung vị nhưng thay n/2 bằng n/4, với nhóm chứa Q1 là nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng n/4. Q3 tìm tương tự với 3n/4. (Toán 11 Kết nối tri thức, Bài 9. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b9-4",
+   "q": "Mốt của mẫu số liệu ghép nhóm?; Công thức mốt ghép nhóm",
+   "a": "Gọi [uj; uj+1) là nhóm có tần số lớn nhất mj, m(j−1) và m(j+1) là tần số hai nhóm liền kề. Mốt Mo = uj + [(mj − m(j−1))/((mj − m(j−1)) + (mj − m(j+1)))]·(uj+1 − uj). (Toán 11 Kết nối tri thức, Bài 9. Các số đặc trưng đo xu thế trung tâm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b10-1",
+   "q": "Các tính chất thừa nhận của hình học không gian?",
+   "a": "Có duy nhất một đường thẳng đi qua hai điểm phân biệt. Có duy nhất một mặt phẳng đi qua ba điểm không thẳng hàng. Nếu đường thẳng có hai điểm thuộc mặt phẳng thì mọi điểm của nó thuộc mặt phẳng. Hai mặt phẳng phân biệt có một điểm chung thì có một đường thẳng chung đi qua điểm đó. (Toán 11 Kết nối tri thức, Bài 10. Đường thẳng và mặt phẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b10-2",
+   "q": "Ba cách xác định mặt phẳng?",
+   "a": "Một mặt phẳng được xác định khi biết: ba điểm không thẳng hàng; hoặc một đường thẳng và một điểm không thuộc đường thẳng đó; hoặc hai đường thẳng cắt nhau. (Toán 11 Kết nối tri thức, Bài 10. Đường thẳng và mặt phẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b10-3",
+   "q": "Cách tìm giao tuyến của hai mặt phẳng?",
+   "a": "Tìm hai điểm chung phân biệt của hai mặt phẳng; đường thẳng đi qua hai điểm đó là giao tuyến. Điểm chung thường là giao điểm của hai đường thẳng lần lượt nằm trong hai mặt phẳng và cùng nằm trong một mặt phẳng thứ ba. (Toán 11 Kết nối tri thức, Bài 10. Đường thẳng và mặt phẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b10-4",
+   "q": "Cách tìm giao điểm của đường thẳng và mặt phẳng?",
+   "a": "Để tìm giao điểm của đường thẳng d và mặt phẳng (P): chọn mặt phẳng (Q) chứa d, tìm giao tuyến Δ của (P) và (Q); giao điểm của d và Δ là giao điểm của d và (P). (Toán 11 Kết nối tri thức, Bài 10. Đường thẳng và mặt phẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b11-1",
+   "q": "Vị trí tương đối của hai đường thẳng trong không gian?; Hai đường thẳng chéo nhau là gì",
+   "a": "Hai đường thẳng trong không gian có thể trùng nhau, song song, cắt nhau hoặc chéo nhau. Hai đường thẳng chéo nhau nếu chúng không cùng nằm trong một mặt phẳng. Hai đường thẳng song song nếu cùng nằm trong một mặt phẳng và không có điểm chung. (Toán 11 Kết nối tri thức, Bài 11. Hai đường thẳng song song.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b11-2",
+   "q": "Định lí về giao tuyến của ba mặt phẳng?",
+   "a": "Nếu ba mặt phẳng phân biệt cắt nhau từng đôi một theo ba giao tuyến phân biệt thì ba giao tuyến ấy hoặc đồng quy hoặc đôi một song song. Nếu hai mặt phẳng chứa hai đường thẳng song song thì giao tuyến của chúng (nếu có) song song hoặc trùng với một trong hai đường thẳng đó. (Toán 11 Kết nối tri thức, Bài 11. Hai đường thẳng song song.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b12-1",
+   "q": "Đường thẳng song song với mặt phẳng khi nào?; Điều kiện đường thẳng song song mặt phẳng",
+   "a": "Đường thẳng d song song với mặt phẳng (P) nếu chúng không có điểm chung. Nếu d không nằm trong (P) và d song song với một đường thẳng nằm trong (P) thì d song song với (P). (Toán 11 Kết nối tri thức, Bài 12. Đường thẳng và mặt phẳng song song.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b13-1",
+   "q": "Hai mặt phẳng song song khi nào?; Điều kiện hai mặt phẳng song song",
+   "a": "Hai mặt phẳng song song nếu chúng không có điểm chung. Nếu mặt phẳng (P) chứa hai đường thẳng cắt nhau cùng song song với mặt phẳng (Q) thì (P) song song với (Q). (Toán 11 Kết nối tri thức, Bài 13. Hai mặt phẳng song song.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b13-2",
+   "q": "Định lí Thalès trong không gian?; Hình lăng trụ và hình hộp",
+   "a": "Ba mặt phẳng đôi một song song chắn trên hai cát tuyến bất kì các đoạn thẳng tương ứng tỉ lệ. Hình lăng trụ có hai đáy là hai đa giác bằng nhau nằm trên hai mặt phẳng song song, các cạnh bên song song và bằng nhau. Hình hộp là hình lăng trụ có đáy là hình bình hành. (Toán 11 Kết nối tri thức, Bài 13. Hai mặt phẳng song song.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b14-1",
+   "q": "Phép chiếu song song là gì?; Tính chất phép chiếu song song",
+   "a": "Phép chiếu song song theo phương l lên mặt phẳng (P) biến mỗi điểm M thành giao điểm của (P) với đường thẳng qua M song song với l. Phép chiếu song song biến ba điểm thẳng hàng thành ba điểm thẳng hàng, giữ nguyên thứ tự, biến hai đường thẳng song song thành hai đường thẳng song song hoặc trùng nhau, giữ nguyên tỉ số độ dài hai đoạn thẳng song song hoặc cùng nằm trên một đường thẳng. (Toán 11 Kết nối tri thức, Bài 14. Phép chiếu song song.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b15-1",
+   "q": "Giới hạn của dãy số?; Dãy số có giới hạn 0",
+   "a": "Dãy (un) có giới hạn 0 nếu |un| nhỏ hơn một số dương bé tùy ý kể từ một số hạng nào đó trở đi. Dãy (un) có giới hạn a nếu lim(un − a) = 0. Các giới hạn thường gặp: lim 1/n = 0, lim 1/n^k = 0 với k nguyên dương, lim qⁿ = 0 khi |q| < 1, lim c = c. (Toán 11 Kết nối tri thức, Bài 15. Giới hạn của dãy số.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b15-2",
+   "q": "Tổng của cấp số nhân lùi vô hạn?",
+   "a": "Cấp số nhân lùi vô hạn là cấp số nhân có công bội q với |q| < 1. Tổng của nó là S = u1 + u1q + u1q² + … = u1/(1 − q). (Toán 11 Kết nối tri thức, Bài 15. Giới hạn của dãy số.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b15-3",
+   "q": "Định lí về giới hạn hữu hạn của dãy số?; Quy tắc tính giới hạn",
+   "a": "Nếu lim un = a và lim vn = b thì lim(un ± vn) = a ± b, lim(un·vn) = a·b, lim(un/vn) = a/b (b ≠ 0), và lim √un = √a nếu un ≥ 0. Với phân thức của n, ta chia tử và mẫu cho lũy thừa cao nhất của n. (Toán 11 Kết nối tri thức, Bài 15. Giới hạn của dãy số.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b16-1",
+   "q": "Giới hạn của hàm số tại một điểm?; Giới hạn một bên",
+   "a": "Hàm số f(x) có giới hạn L khi x dần tới x0 nếu với mọi dãy xn khác x0 dần tới x0 thì f(xn) dần tới L. Giới hạn bên phải kí hiệu x → x0⁺, bên trái x → x0⁻. Giới hạn tại x0 tồn tại và bằng L khi và chỉ khi giới hạn hai bên đều bằng L. (Toán 11 Kết nối tri thức, Bài 16. Giới hạn của hàm số.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b16-2",
+   "q": "Giới hạn vô cực của hàm số?; Giới hạn của 1 chia x",
+   "a": "lim (x → +∞) 1/x = 0, lim (x → −∞) 1/x = 0; lim (x → 0⁺) 1/x = +∞, lim (x → 0⁻) 1/x = −∞. lim (x → +∞) x^k = +∞ với k nguyên dương. Với dạng 0/0 của phân thức, ta phân tích tử và mẫu thành nhân tử để rút gọn. (Toán 11 Kết nối tri thức, Bài 16. Giới hạn của hàm số.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b17-1",
+   "q": "Hàm số liên tục tại một điểm là gì?",
+   "a": "Hàm số f(x) xác định trên khoảng chứa x0 liên tục tại x0 nếu lim (x → x0) f(x) = f(x0). Hàm số liên tục trên một khoảng nếu liên tục tại mọi điểm của khoảng đó. (Toán 11 Kết nối tri thức, Bài 17. Hàm số liên tục.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b17-2",
+   "q": "Các hàm số liên tục?; Tính liên tục của hàm sơ cấp",
+   "a": "Hàm đa thức, hàm phân thức hữu tỉ, hàm căn thức, hàm lượng giác liên tục trên từng khoảng của tập xác định. Tổng, hiệu, tích, thương (mẫu khác 0) của các hàm liên tục là hàm liên tục. (Toán 11 Kết nối tri thức, Bài 17. Hàm số liên tục.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b17-3",
+   "q": "Định lí giá trị trung gian?; Chứng minh phương trình có nghiệm",
+   "a": "Nếu hàm số f liên tục trên đoạn [a; b] và f(a)·f(b) < 0 thì phương trình f(x) = 0 có ít nhất một nghiệm thuộc khoảng (a; b). (Toán 11 Kết nối tri thức, Bài 17. Hàm số liên tục.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b18-1",
+   "q": "Lũy thừa với số mũ nguyên?; Quy ước a mũ 0",
+   "a": "Với a ≠ 0 và n nguyên dương: a⁰ = 1, a^(−n) = 1/aⁿ. 0⁰ và 0^(−n) không có nghĩa. (Toán 11 Kết nối tri thức, Bài 18. Lũy thừa với số mũ thực.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b18-2",
+   "q": "Căn bậc n?; Lũy thừa với số mũ hữu tỉ",
+   "a": "Số b gọi là căn bậc n của a nếu bⁿ = a. Với a > 0, m nguyên, n nguyên dương: a^(m/n) = ⁿ√(a^m). Ví dụ 8^(1/3) = 2, 4^(3/2) = 8. (Toán 11 Kết nối tri thức, Bài 18. Lũy thừa với số mũ thực.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b18-3",
+   "q": "Tính chất của lũy thừa với số mũ thực?",
+   "a": "Với a, b > 0 và α, β thực: a^α·a^β = a^(α+β); a^α/a^β = a^(α−β); (a^α)^β = a^(αβ); (ab)^α = a^α·b^α; (a/b)^α = a^α/b^α. Nếu a > 1 thì a^α > a^β ⇔ α > β; nếu 0 < a < 1 thì a^α > a^β ⇔ α < β. (Toán 11 Kết nối tri thức, Bài 18. Lũy thừa với số mũ thực.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b19-1",
+   "q": "Lôgarit là gì?; Định nghĩa logarit",
+   "a": "Với a > 0, a ≠ 1 và b > 0, số α thỏa mãn a^α = b gọi là lôgarit cơ số a của b, kí hiệu log_a b. Lôgarit cơ số 10 là lôgarit thập phân (log b), lôgarit cơ số e là lôgarit tự nhiên (ln b), với e ≈ 2,718. (Toán 11 Kết nối tri thức, Bài 19. Lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b19-2",
+   "q": "Tính chất của lôgarit?; Công thức logarit",
+   "a": "log_a 1 = 0; log_a a = 1; a^(log_a b) = b; log_a(bc) = log_a b + log_a c; log_a(b/c) = log_a b − log_a c; log_a(b^α) = α·log_a b (a > 0, a ≠ 1; b, c > 0). (Toán 11 Kết nối tri thức, Bài 19. Lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b19-3",
+   "q": "Công thức đổi cơ số lôgarit?",
+   "a": "log_a b = log_c b / log_c a (a, c > 0, khác 1; b > 0). Hệ quả: log_a b = 1/log_b a (b ≠ 1); log_(a^α) b = (1/α)·log_a b. (Toán 11 Kết nối tri thức, Bài 19. Lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b20-1",
+   "q": "Hàm số mũ là gì?; Tính chất hàm số mũ",
+   "a": "Hàm số mũ y = a^x (a > 0, a ≠ 1) có tập xác định ℝ, tập giá trị (0; +∞). Nếu a > 1 thì hàm số đồng biến, nếu 0 < a < 1 thì nghịch biến. Đồ thị luôn đi qua điểm (0; 1) và nằm phía trên trục hoành. (Toán 11 Kết nối tri thức, Bài 20. Hàm số mũ và hàm số lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b20-2",
+   "q": "Hàm số lôgarit là gì?; Tính chất hàm số logarit",
+   "a": "Hàm số lôgarit y = log_a x (a > 0, a ≠ 1) có tập xác định (0; +∞), tập giá trị ℝ. Nếu a > 1 thì đồng biến, nếu 0 < a < 1 thì nghịch biến. Đồ thị luôn đi qua điểm (1; 0) và nằm bên phải trục tung. (Toán 11 Kết nối tri thức, Bài 20. Hàm số mũ và hàm số lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b21-1",
+   "q": "Giải phương trình mũ cơ bản a mũ x bằng b?",
+   "a": "Với a > 0, a ≠ 1: nếu b ≤ 0 thì a^x = b vô nghiệm; nếu b > 0 thì a^x = b ⇔ x = log_a b. Ngoài ra a^u = a^v ⇔ u = v. (Toán 11 Kết nối tri thức, Bài 21. Phương trình, bất phương trình mũ và lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b21-2",
+   "q": "Giải phương trình lôgarit cơ bản?",
+   "a": "Với a > 0, a ≠ 1: log_a x = b ⇔ x = a^b. log_a u = log_a v ⇔ u = v > 0. Luôn đặt điều kiện biểu thức trong lôgarit dương trước khi giải. (Toán 11 Kết nối tri thức, Bài 21. Phương trình, bất phương trình mũ và lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b21-3",
+   "q": "Giải bất phương trình mũ và bất phương trình lôgarit?",
+   "a": "Nếu a > 1: a^u > a^v ⇔ u > v; log_a u > log_a v ⇔ u > v > 0 (giữ chiều). Nếu 0 < a < 1: a^u > a^v ⇔ u < v; log_a u > log_a v ⇔ 0 < u < v (đổi chiều). (Toán 11 Kết nối tri thức, Bài 21. Phương trình, bất phương trình mũ và lôgarit.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b22-1",
+   "q": "Góc giữa hai đường thẳng trong không gian?; Hai đường thẳng vuông góc",
+   "a": "Góc giữa hai đường thẳng a và b trong không gian là góc giữa hai đường thẳng a', b' cùng đi qua một điểm và lần lượt song song (hoặc trùng) với a, b; góc này từ 0° đến 90°. Hai đường thẳng vuông góc nếu góc giữa chúng bằng 90°. (Toán 11 Kết nối tri thức, Bài 22. Hai đường thẳng vuông góc.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b23-1",
+   "q": "Đường thẳng vuông góc với mặt phẳng khi nào?; Điều kiện đường thẳng vuông góc mặt phẳng",
+   "a": "Đường thẳng d vuông góc với mặt phẳng (P) nếu d vuông góc với mọi đường thẳng nằm trong (P). Điều kiện: nếu d vuông góc với hai đường thẳng cắt nhau cùng nằm trong (P) thì d vuông góc với (P). (Toán 11 Kết nối tri thức, Bài 23. Đường thẳng vuông góc với mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b23-2",
+   "q": "Định lí ba đường vuông góc?",
+   "a": "Cho đường thẳng a nằm trong mặt phẳng (P) và đường thẳng b không vuông góc với (P), b' là hình chiếu vuông góc của b trên (P). Khi đó a vuông góc với b khi và chỉ khi a vuông góc với b'. (Toán 11 Kết nối tri thức, Bài 23. Đường thẳng vuông góc với mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b24-1",
+   "q": "Góc giữa đường thẳng và mặt phẳng là gì?; Cách xác định góc giữa đường thẳng và mặt phẳng",
+   "a": "Nếu d không vuông góc với (P), góc giữa d và (P) là góc giữa d và hình chiếu vuông góc d' của nó trên (P). Nếu d vuông góc với (P) thì góc bằng 90°. Cách làm: tìm giao điểm A của d với (P), lấy M trên d, tìm hình chiếu H của M trên (P); góc cần tìm là góc MAH. (Toán 11 Kết nối tri thức, Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b25-1",
+   "q": "Góc giữa hai mặt phẳng?; Góc nhị diện là gì",
+   "a": "Góc giữa hai mặt phẳng là góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng đó. Góc nhị diện tạo bởi hai nửa mặt phẳng chung bờ d; góc phẳng nhị diện là góc tạo bởi hai tia cùng vuông góc với d tại một điểm, mỗi tia nằm trên một nửa mặt phẳng. (Toán 11 Kết nối tri thức, Bài 25. Hai mặt phẳng vuông góc.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b25-2",
+   "q": "Hai mặt phẳng vuông góc khi nào?; Điều kiện hai mặt phẳng vuông góc",
+   "a": "Hai mặt phẳng vuông góc nếu góc giữa chúng bằng 90°. Điều kiện: nếu mặt phẳng này chứa một đường thẳng vuông góc với mặt phẳng kia thì hai mặt phẳng vuông góc với nhau. (Toán 11 Kết nối tri thức, Bài 25. Hai mặt phẳng vuông góc.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b25-3",
+   "q": "Hình lăng trụ đứng lăng trụ đều?; Hình chóp đều là gì",
+   "a": "Lăng trụ đứng có cạnh bên vuông góc với mặt đáy; lăng trụ đều là lăng trụ đứng có đáy là đa giác đều. Hình hộp chữ nhật là hình hộp đứng có đáy là hình chữ nhật. Hình chóp đều có đáy là đa giác đều và chân đường cao trùng với tâm của đáy. (Toán 11 Kết nối tri thức, Bài 25. Hai mặt phẳng vuông góc.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b26-1",
+   "q": "Khoảng cách từ một điểm đến một mặt phẳng?; Khoảng cách giữa hai đường thẳng chéo nhau",
+   "a": "Khoảng cách từ điểm M đến mặt phẳng (P) là độ dài MH, với H là hình chiếu vuông góc của M trên (P). Khoảng cách giữa hai đường thẳng chéo nhau là độ dài đoạn vuông góc chung của chúng, cũng bằng khoảng cách từ một đường thẳng đến mặt phẳng song song với nó chứa đường thẳng kia. (Toán 11 Kết nối tri thức, Bài 26. Khoảng cách.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b27-1",
+   "q": "Công thức thể tích khối chóp?; Thể tích khối lăng trụ",
+   "a": "Thể tích khối chóp V = (1/3)·S·h; thể tích khối lăng trụ V = S·h, với S là diện tích đáy, h là chiều cao. Khối hộp chữ nhật có V = abc, khối lập phương cạnh a có V = a³. (Toán 11 Kết nối tri thức, Bài 27. Thể tích.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b27-2",
+   "q": "Thể tích khối chóp cụt đều?",
+   "a": "Thể tích khối chóp cụt đều V = (1/3)·h·(S + √(S·S') + S'), với h là chiều cao, S và S' là diện tích hai đáy. (Toán 11 Kết nối tri thức, Bài 27. Thể tích.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b28-1",
+   "q": "Biến cố hợp và biến cố giao là gì?",
+   "a": "Biến cố hợp A ∪ B là biến cố 'A hoặc B xảy ra'. Biến cố giao A ∩ B (viết AB) là biến cố 'cả A và B cùng xảy ra'. Hai biến cố xung khắc nếu A ∩ B = ∅, tức là chúng không thể cùng xảy ra. (Toán 11 Kết nối tri thức, Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b28-2",
+   "q": "Hai biến cố độc lập là gì?",
+   "a": "Hai biến cố A và B độc lập nếu việc xảy ra hay không xảy ra của biến cố này không làm thay đổi xác suất xảy ra của biến cố kia. Nếu A và B độc lập thì A và B̄, Ā và B, Ā và B̄ cũng độc lập. (Toán 11 Kết nối tri thức, Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b29-1",
+   "q": "Công thức cộng xác suất?",
+   "a": "Với hai biến cố bất kì: P(A ∪ B) = P(A) + P(B) − P(AB). Nếu A và B xung khắc thì P(A ∪ B) = P(A) + P(B). (Toán 11 Kết nối tri thức, Bài 29. Công thức cộng xác suất.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b30-1",
+   "q": "Công thức nhân xác suất?",
+   "a": "Nếu hai biến cố A và B độc lập thì P(AB) = P(A)·P(B). Ngược lại, nếu P(AB) ≠ P(A)·P(B) thì A và B không độc lập. (Toán 11 Kết nối tri thức, Bài 30. Công thức nhân xác suất cho hai biến cố độc lập.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b31-1",
+   "q": "Đạo hàm là gì?; Định nghĩa đạo hàm tại một điểm",
+   "a": "Đạo hàm của hàm số y = f(x) tại x0 là giới hạn hữu hạn (nếu có) f'(x0) = lim (x → x0) [f(x) − f(x0)]/(x − x0). Ý nghĩa vật lí: nếu s = s(t) là quãng đường thì s'(t0) là vận tốc tức thời tại thời điểm t0. (Toán 11 Kết nối tri thức, Bài 31. Định nghĩa và ý nghĩa của đạo hàm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b31-2",
+   "q": "Ý nghĩa hình học của đạo hàm?; Phương trình tiếp tuyến",
+   "a": "f'(x0) là hệ số góc của tiếp tuyến với đồ thị hàm số y = f(x) tại điểm M(x0; f(x0)). Phương trình tiếp tuyến tại M là y = f'(x0)(x − x0) + f(x0). (Toán 11 Kết nối tri thức, Bài 31. Định nghĩa và ý nghĩa của đạo hàm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b32-1",
+   "q": "Đạo hàm của các hàm số thường gặp?; Đạo hàm x mũ n",
+   "a": "(c)' = 0; (x)' = 1; (xⁿ)' = n·x^(n−1); (√x)' = 1/(2√x) với x > 0; (1/x)' = −1/x². (Toán 11 Kết nối tri thức, Bài 32. Các quy tắc tính đạo hàm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b32-2",
+   "q": "Quy tắc tính đạo hàm của tổng hiệu tích thương?",
+   "a": "(u ± v)' = u' ± v'; (uv)' = u'v + uv'; (ku)' = k·u'; (u/v)' = (u'v − uv')/v² với v ≠ 0. (Toán 11 Kết nối tri thức, Bài 32. Các quy tắc tính đạo hàm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b32-3",
+   "q": "Đạo hàm của hàm số hợp?",
+   "a": "Nếu u = g(x) có đạo hàm u'x và y = f(u) có đạo hàm y'u thì hàm hợp y = f(g(x)) có đạo hàm y'x = y'u·u'x. Ví dụ (uⁿ)' = n·u^(n−1)·u'; (√u)' = u'/(2√u). (Toán 11 Kết nối tri thức, Bài 32. Các quy tắc tính đạo hàm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b32-4",
+   "q": "Đạo hàm của hàm số lượng giác?",
+   "a": "(sin x)' = cos x; (cos x)' = −sin x; (tan x)' = 1/cos²x; (cot x)' = −1/sin²x. Với hàm hợp: (sin u)' = u'·cos u; (cos u)' = −u'·sin u. (Toán 11 Kết nối tri thức, Bài 32. Các quy tắc tính đạo hàm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b32-5",
+   "q": "Đạo hàm của e mũ x và ln x?; Đạo hàm của hàm số mũ và hàm số lôgarit",
+   "a": "(e^x)' = e^x; (a^x)' = a^x·ln a; (ln x)' = 1/x (x > 0); (log_a x)' = 1/(x·ln a). Với hàm hợp: (e^u)' = u'·e^u; (ln u)' = u'/u. (Toán 11 Kết nối tri thức, Bài 32. Các quy tắc tính đạo hàm.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t11-b33-1",
+   "q": "Đạo hàm cấp hai là gì?; Ý nghĩa cơ học của đạo hàm cấp hai",
+   "a": "Đạo hàm cấp hai f''(x) là đạo hàm của f'(x). Nếu s = s(t) là phương trình chuyển động thì s''(t) là gia tốc tức thời của chuyển động tại thời điểm t. (Toán 11 Kết nối tri thức, Bài 33. Đạo hàm cấp hai.)",
+   "mon": "Toán",
+   "lop": "11"
+  },
+  {
+   "id": "t12-b1-1",
+   "q": "Xét tính đơn điệu bằng đạo hàm?; Điều kiện hàm số đồng biến nghịch biến",
+   "a": "Cho hàm số y = f(x) có đạo hàm trên khoảng K. Nếu f'(x) > 0 với mọi x thuộc K thì f đồng biến trên K; nếu f'(x) < 0 với mọi x thuộc K thì f nghịch biến trên K. Nếu f'(x) ≥ 0 (hoặc ≤ 0) và dấu bằng chỉ xảy ra tại hữu hạn điểm thì kết luận vẫn đúng. (Toán 12 Kết nối tri thức, Bài 1. Tính đơn điệu và cực trị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b1-2",
+   "q": "Các bước xét tính đơn điệu của hàm số?",
+   "a": "Bước 1: tìm tập xác định. Bước 2: tính f'(x), tìm các điểm f'(x) = 0 hoặc không xác định. Bước 3: sắp xếp các điểm đó theo thứ tự tăng dần, lập bảng biến thiên. Bước 4: kết luận các khoảng đồng biến, nghịch biến. (Toán 12 Kết nối tri thức, Bài 1. Tính đơn điệu và cực trị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b1-3",
+   "q": "Cực trị của hàm số là gì?; Điểm cực đại cực tiểu",
+   "a": "x0 là điểm cực đại của f nếu f(x) < f(x0) với mọi x ≠ x0 thuộc một khoảng chứa x0; f(x0) là giá trị cực đại. Tương tự với cực tiểu khi f(x) > f(x0). Nếu f'(x) đổi dấu từ dương sang âm khi qua x0 thì x0 là điểm cực đại; đổi dấu từ âm sang dương thì x0 là điểm cực tiểu. (Toán 12 Kết nối tri thức, Bài 1. Tính đơn điệu và cực trị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b2-1",
+   "q": "Cách tìm giá trị lớn nhất nhỏ nhất của hàm số trên một đoạn?",
+   "a": "Với f liên tục trên đoạn [a; b]: Bước 1: tìm các điểm x1, …, xn trong (a; b) mà f'(x) = 0 hoặc không xác định. Bước 2: tính f(a), f(x1), …, f(xn), f(b). Bước 3: số lớn nhất là giá trị lớn nhất, số nhỏ nhất là giá trị nhỏ nhất của f trên [a; b]. (Toán 12 Kết nối tri thức, Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b3-1",
+   "q": "Tiệm cận ngang là gì?; Đường tiệm cận ngang",
+   "a": "Đường thẳng y = y0 là tiệm cận ngang của đồ thị y = f(x) nếu lim (x → +∞) f(x) = y0 hoặc lim (x → −∞) f(x) = y0. Với y = (ax + b)/(cx + d), c ≠ 0, tiệm cận ngang là y = a/c. (Toán 12 Kết nối tri thức, Bài 3. Đường tiệm cận của đồ thị hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b3-2",
+   "q": "Tiệm cận đứng là gì?; Đường tiệm cận đứng",
+   "a": "Đường thẳng x = x0 là tiệm cận đứng của đồ thị y = f(x) nếu ít nhất một trong các giới hạn một bên của f(x) khi x → x0⁺ hoặc x → x0⁻ bằng +∞ hoặc −∞. Với y = (ax + b)/(cx + d), c ≠ 0, ad − bc ≠ 0, tiệm cận đứng là x = −d/c. (Toán 12 Kết nối tri thức, Bài 3. Đường tiệm cận của đồ thị hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b3-3",
+   "q": "Tiệm cận xiên là gì?; Đường tiệm cận xiên",
+   "a": "Đường thẳng y = ax + b (a ≠ 0) là tiệm cận xiên của đồ thị y = f(x) nếu lim [f(x) − (ax + b)] = 0 khi x → +∞ hoặc x → −∞. Cách tìm: a = lim f(x)/x, b = lim [f(x) − ax]. (Toán 12 Kết nối tri thức, Bài 3. Đường tiệm cận của đồ thị hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b4-1",
+   "q": "Sơ đồ khảo sát và vẽ đồ thị hàm số?",
+   "a": "Bước 1: tìm tập xác định. Bước 2: xét sự biến thiên: tính y', tìm điểm y' = 0 hoặc không xác định, tìm giới hạn, tiệm cận (nếu có), lập bảng biến thiên. Bước 3: vẽ đồ thị: tìm giao điểm với các trục, điểm đặc biệt, tâm đối xứng (nếu có). (Toán 12 Kết nối tri thức, Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b4-2",
+   "q": "Đồ thị hàm số bậc ba có đặc điểm gì?",
+   "a": "Đồ thị hàm số y = ax³ + bx² + cx + d (a ≠ 0) có tâm đối xứng là điểm có hoành độ x0 thỏa mãn y''(x0) = 0. Nếu phương trình y' = 0 có hai nghiệm phân biệt thì hàm số có hai cực trị; nếu không thì hàm số không có cực trị. (Toán 12 Kết nối tri thức, Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b4-3",
+   "q": "Đồ thị hàm số y = (ax + b)/(cx + d) có đặc điểm gì?; Đồ thị hàm số phân thức bậc nhất trên bậc nhất",
+   "a": "Đồ thị hàm số y = (ax + b)/(cx + d) (c ≠ 0, ad − bc ≠ 0) có tiệm cận đứng x = −d/c, tiệm cận ngang y = a/c; giao điểm hai tiệm cận là tâm đối xứng. Hàm số đồng biến hoặc nghịch biến trên từng khoảng xác định, không có cực trị. (Toán 12 Kết nối tri thức, Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b5-1",
+   "q": "Ứng dụng đạo hàm vào bài toán thực tế tối ưu?",
+   "a": "Cách làm: chọn ẩn x và đặt điều kiện thực tế cho x; lập hàm số f(x) biểu diễn đại lượng cần tối ưu (chi phí, diện tích, lợi nhuận…); dùng đạo hàm tìm giá trị lớn nhất hoặc nhỏ nhất của f trên miền điều kiện; trả lời bài toán. Trong kinh tế, đạo hàm của hàm chi phí là chi phí biên. (Toán 12 Kết nối tri thức, Bài 5. Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b6-1",
+   "q": "Vectơ trong không gian?; Quy tắc hình hộp",
+   "a": "Các khái niệm và phép toán vectơ trong không gian định nghĩa như trong mặt phẳng. Quy tắc hình hộp: nếu ABCD.A'B'C'D' là hình hộp thì vectơ AB + vectơ AD + vectơ AA' = vectơ AC'. (Toán 12 Kết nối tri thức, Bài 6. Vectơ trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b6-2",
+   "q": "Tích vô hướng của hai vectơ trong không gian?",
+   "a": "Tích vô hướng của hai vectơ u và v khác 0 là u·v = |u|·|v|·cos(u, v); nếu một trong hai vectơ bằng 0 thì tích vô hướng bằng 0. Hai vectơ vuông góc khi và chỉ khi u·v = 0. (Toán 12 Kết nối tri thức, Bài 6. Vectơ trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b7-1",
+   "q": "Hệ trục tọa độ Oxyz?; Tọa độ của điểm trong không gian",
+   "a": "Hệ trục tọa độ Oxyz gồm ba trục Ox, Oy, Oz đôi một vuông góc tại gốc O với các vectơ đơn vị i, j, k. Điểm M có tọa độ (x; y; z) nếu vectơ OM = x·i + y·j + z·k; x là hoành độ, y là tung độ, z là cao độ. (Toán 12 Kết nối tri thức, Bài 7. Hệ trục tọa độ trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b8-1",
+   "q": "Biểu thức tọa độ các phép toán vectơ trong không gian?",
+   "a": "Với a = (x; y; z), b = (x'; y'; z'): a + b = (x + x'; y + y'; z + z'); a − b = (x − x'; y − y'; z − z'); k·a = (kx; ky; kz); a·b = xx' + yy' + zz'; |a| = √(x² + y² + z²). (Toán 12 Kết nối tri thức, Bài 8. Biểu thức tọa độ của các phép toán vectơ.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b8-2",
+   "q": "Tọa độ vectơ AB trong không gian?; Độ dài đoạn thẳng trong Oxyz",
+   "a": "Nếu A(xA; yA; zA), B(xB; yB; zB) thì vectơ AB = (xB − xA; yB − yA; zB − zA) và AB = √((xB − xA)² + (yB − yA)² + (zB − zA)²). Trung điểm AB có tọa độ là trung bình cộng các tọa độ của A và B. (Toán 12 Kết nối tri thức, Bài 8. Biểu thức tọa độ của các phép toán vectơ.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b8-3",
+   "q": "Tích có hướng của hai vectơ là gì?; Công thức tích có hướng",
+   "a": "Tích có hướng của a = (a1; a2; a3) và b = (b1; b2; b3) là vectơ [a, b] = (a2b3 − a3b2; a3b1 − a1b3; a1b2 − a2b1), vuông góc với cả a và b. Hai vectơ cùng phương khi và chỉ khi [a, b] = 0. Diện tích tam giác ABC bằng (1/2)·|[AB, AC]|. (Toán 12 Kết nối tri thức, Bài 8. Biểu thức tọa độ của các phép toán vectơ.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b9-1",
+   "q": "Khoảng biến thiên của mẫu số liệu ghép nhóm?; Khoảng tứ phân vị ghép nhóm",
+   "a": "Với mẫu số liệu ghép nhóm, khoảng biến thiên R = đầu mút phải của nhóm cuối cùng trừ đầu mút trái của nhóm đầu tiên (các nhóm có tần số khác 0). Khoảng tứ phân vị ΔQ = Q3 − Q1, phản ánh độ phân tán của 50% số liệu nằm giữa. (Toán 12 Kết nối tri thức, Bài 9. Khoảng biến thiên và khoảng tứ phân vị.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b10-1",
+   "q": "Phương sai của mẫu số liệu ghép nhóm?; Độ lệch chuẩn ghép nhóm",
+   "a": "Phương sai s² = [m1(x1 − x̄)² + m2(x2 − x̄)² + … + mk(xk − x̄)²]/n, với xi là giá trị đại diện, mi là tần số của nhóm i, n là cỡ mẫu. Có thể tính s² = (m1x1² + … + mkxk²)/n − x̄². Độ lệch chuẩn s = √(s²). (Toán 12 Kết nối tri thức, Bài 10. Phương sai và độ lệch chuẩn.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b11-1",
+   "q": "Nguyên hàm là gì?; Định nghĩa nguyên hàm",
+   "a": "Hàm số F(x) là một nguyên hàm của f(x) trên khoảng K nếu F'(x) = f(x) với mọi x thuộc K. Khi đó mọi nguyên hàm của f có dạng F(x) + C, kí hiệu ∫f(x)dx = F(x) + C, với C là hằng số. (Toán 12 Kết nối tri thức, Bài 11. Nguyên hàm.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b11-2",
+   "q": "Tính chất của nguyên hàm?",
+   "a": "∫k·f(x)dx = k·∫f(x)dx (k ≠ 0); ∫[f(x) ± g(x)]dx = ∫f(x)dx ± ∫g(x)dx; ∫f'(x)dx = f(x) + C. (Toán 12 Kết nối tri thức, Bài 11. Nguyên hàm.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b11-3",
+   "q": "Bảng nguyên hàm của các hàm số thường gặp?; Nguyên hàm x mũ n",
+   "a": "∫0dx = C; ∫dx = x + C; ∫x^α dx = x^(α+1)/(α + 1) + C (α ≠ −1); ∫(1/x)dx = ln|x| + C; ∫e^x dx = e^x + C; ∫a^x dx = a^x/ln a + C; ∫cos x dx = sin x + C; ∫sin x dx = −cos x + C; ∫dx/cos²x = tan x + C; ∫dx/sin²x = −cot x + C. (Toán 12 Kết nối tri thức, Bài 11. Nguyên hàm.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b12-1",
+   "q": "Tích phân là gì?; Công thức Newton Leibniz",
+   "a": "Nếu F là một nguyên hàm của f liên tục trên [a; b] thì tích phân từ a đến b của f(x)dx bằng F(b) − F(a), viết là [F(x)] từ a đến b. Đây là công thức Newton – Leibniz. (Toán 12 Kết nối tri thức, Bài 12. Tích phân.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b12-2",
+   "q": "Tính chất của tích phân?",
+   "a": "Tích phân từ a đến a bằng 0; đổi cận thì đổi dấu; tích phân của k·f bằng k nhân tích phân của f; tích phân của tổng bằng tổng các tích phân; với c thuộc [a; b], tích phân từ a đến b bằng tích phân từ a đến c cộng tích phân từ c đến b. (Toán 12 Kết nối tri thức, Bài 12. Tích phân.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b12-3",
+   "q": "Ý nghĩa hình học của tích phân?",
+   "a": "Nếu f liên tục và không âm trên [a; b] thì tích phân từ a đến b của f(x)dx là diện tích hình thang cong giới hạn bởi đồ thị y = f(x), trục Ox và hai đường thẳng x = a, x = b. Trong vật lí, tích phân của vận tốc theo thời gian là quãng đường đi được. (Toán 12 Kết nối tri thức, Bài 12. Tích phân.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b13-1",
+   "q": "Diện tích hình phẳng giới hạn bởi đồ thị và trục hoành?; Công thức diện tích bằng tích phân",
+   "a": "Diện tích hình phẳng giới hạn bởi đồ thị y = f(x), trục Ox, x = a, x = b là S = tích phân từ a đến b của |f(x)|dx. Hình phẳng giới hạn bởi y = f(x), y = g(x), x = a, x = b có diện tích S = tích phân từ a đến b của |f(x) − g(x)|dx. (Toán 12 Kết nối tri thức, Bài 13. Ứng dụng hình học của tích phân.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b13-2",
+   "q": "Thể tích vật thể tròn xoay?; Công thức thể tích khối tròn xoay",
+   "a": "Quay hình thang cong giới hạn bởi y = f(x), trục Ox, x = a, x = b quanh trục Ox thì khối tròn xoay có thể tích V = π·tích phân từ a đến b của [f(x)]²dx. Vật thể có diện tích mặt cắt S(x) thì V = tích phân từ a đến b của S(x)dx. (Toán 12 Kết nối tri thức, Bài 13. Ứng dụng hình học của tích phân.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b14-1",
+   "q": "Vectơ pháp tuyến của mặt phẳng?; Cặp vectơ chỉ phương",
+   "a": "Vectơ n khác 0 có giá vuông góc với mặt phẳng (P) là vectơ pháp tuyến của (P). Nếu u, v không cùng phương và có giá song song hoặc nằm trong (P) thì [u, v] là một vectơ pháp tuyến của (P). (Toán 12 Kết nối tri thức, Bài 14. Phương trình mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b14-2",
+   "q": "Phương trình tổng quát của mặt phẳng?",
+   "a": "Mặt phẳng đi qua M(x0; y0; z0) có vectơ pháp tuyến n = (A; B; C) có phương trình A(x − x0) + B(y − y0) + C(z − z0) = 0, đưa về dạng Ax + By + Cz + D = 0 với A, B, C không đồng thời bằng 0. (Toán 12 Kết nối tri thức, Bài 14. Phương trình mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b14-3",
+   "q": "Phương trình mặt phẳng theo đoạn chắn?",
+   "a": "Mặt phẳng cắt ba trục tọa độ tại A(a; 0; 0), B(0; b; 0), C(0; 0; c) với abc ≠ 0 có phương trình x/a + y/b + z/c = 1. (Toán 12 Kết nối tri thức, Bài 14. Phương trình mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b14-4",
+   "q": "Khoảng cách từ một điểm đến một mặt phẳng trong Oxyz?",
+   "a": "Khoảng cách từ M(x0; y0; z0) đến mặt phẳng Ax + By + Cz + D = 0 là d = |Ax0 + By0 + Cz0 + D| / √(A² + B² + C²). (Toán 12 Kết nối tri thức, Bài 14. Phương trình mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b14-5",
+   "q": "Điều kiện hai mặt phẳng song song vuông góc?",
+   "a": "Hai mặt phẳng có vectơ pháp tuyến n1, n2. Chúng vuông góc khi và chỉ khi n1·n2 = 0. Chúng song song hoặc trùng nhau khi n1, n2 cùng phương; song song khi thêm điều kiện không có điểm chung. (Toán 12 Kết nối tri thức, Bài 14. Phương trình mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b15-1",
+   "q": "Phương trình tham số của đường thẳng trong không gian?",
+   "a": "Đường thẳng đi qua M(x0; y0; z0) có vectơ chỉ phương u = (a; b; c) có phương trình tham số: x = x0 + at, y = y0 + bt, z = z0 + ct, với t là tham số. (Toán 12 Kết nối tri thức, Bài 15. Phương trình đường thẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b15-2",
+   "q": "Phương trình chính tắc của đường thẳng?",
+   "a": "Nếu a, b, c đều khác 0, đường thẳng đi qua M(x0; y0; z0) có vectơ chỉ phương u = (a; b; c) có phương trình chính tắc (x − x0)/a = (y − y0)/b = (z − z0)/c. (Toán 12 Kết nối tri thức, Bài 15. Phương trình đường thẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b15-3",
+   "q": "Vị trí tương đối của hai đường thẳng trong không gian Oxyz?",
+   "a": "Hai đường thẳng có vectơ chỉ phương u1, u2, đi qua M1, M2. Nếu u1, u2 cùng phương thì song song hoặc trùng nhau. Nếu không cùng phương: cắt nhau khi [u1, u2]·vectơ M1M2 = 0, chéo nhau khi [u1, u2]·vectơ M1M2 ≠ 0. (Toán 12 Kết nối tri thức, Bài 15. Phương trình đường thẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b16-1",
+   "q": "Công thức góc giữa hai đường thẳng trong không gian?",
+   "a": "Nếu hai đường thẳng có vectơ chỉ phương u1, u2 thì cos(Δ1, Δ2) = |u1·u2| / (|u1|·|u2|). (Toán 12 Kết nối tri thức, Bài 16. Công thức tính góc trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b16-2",
+   "q": "Công thức góc giữa đường thẳng và mặt phẳng?; Góc giữa hai mặt phẳng",
+   "a": "Góc giữa đường thẳng có vectơ chỉ phương u và mặt phẳng có vectơ pháp tuyến n: sin(Δ, (P)) = |u·n| / (|u|·|n|). Góc giữa hai mặt phẳng có vectơ pháp tuyến n1, n2: cos((P), (Q)) = |n1·n2| / (|n1|·|n2|). (Toán 12 Kết nối tri thức, Bài 16. Công thức tính góc trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b17-1",
+   "q": "Phương trình mặt cầu?; Phương trình mặt cầu tâm I bán kính R",
+   "a": "Mặt cầu tâm I(a; b; c), bán kính R có phương trình (x − a)² + (y − b)² + (z − c)² = R². Phương trình x² + y² + z² − 2ax − 2by − 2cz + d = 0 là phương trình mặt cầu khi a² + b² + c² − d > 0, có tâm I(a; b; c), bán kính R = √(a² + b² + c² − d). (Toán 12 Kết nối tri thức, Bài 17. Phương trình mặt cầu.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b18-1",
+   "q": "Xác suất có điều kiện là gì?; Công thức xác suất có điều kiện",
+   "a": "Xác suất của biến cố A với điều kiện biến cố B đã xảy ra, kí hiệu P(A | B), được tính bởi P(A | B) = P(AB)/P(B), với P(B) > 0. Công thức nhân xác suất: P(AB) = P(B)·P(A | B). (Toán 12 Kết nối tri thức, Bài 18. Xác suất có điều kiện.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b19-1",
+   "q": "Công thức xác suất toàn phần?",
+   "a": "Với hai biến cố A, B và 0 < P(B) < 1: P(A) = P(B)·P(A | B) + P(B̄)·P(A | B̄). Có thể dùng sơ đồ hình cây để tính. (Toán 12 Kết nối tri thức, Bài 19. Công thức xác suất toàn phần và công thức Bayes.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b19-2",
+   "q": "Công thức Bayes?; Công thức bây ét",
+   "a": "Với P(A) > 0 và 0 < P(B) < 1: P(B | A) = P(B)·P(A | B) / P(A) = P(B)·P(A | B) / [P(B)·P(A | B) + P(B̄)·P(A | B̄)]. Công thức Bayes cho biết xác suất của nguyên nhân B khi đã biết kết quả A xảy ra. (Toán 12 Kết nối tri thức, Bài 19. Công thức xác suất toàn phần và công thức Bayes.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b1-4",
+   "q": "Các bước tìm cực trị của hàm số?",
+   "a": "Bước 1: tìm tập xác định. Bước 2: tính f'(x), tìm các điểm f'(x) = 0 hoặc f'(x) không xác định. Bước 3: lập bảng biến thiên. Bước 4: từ bảng biến thiên kết luận: f'(x) đổi dấu từ dương sang âm là điểm cực đại, từ âm sang dương là điểm cực tiểu. (Toán 12 Kết nối tri thức, Bài 1. Tính đơn điệu và cực trị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b2-2",
+   "q": "Giá trị lớn nhất nhỏ nhất của hàm số trên một khoảng?; Định nghĩa giá trị lớn nhất",
+   "a": "Số M là giá trị lớn nhất của f trên tập D nếu f(x) ≤ M với mọi x thuộc D và có x0 thuộc D sao cho f(x0) = M; tương tự với giá trị nhỏ nhất m. Trên một khoảng, ta lập bảng biến thiên của f trên khoảng đó rồi đọc giá trị lớn nhất, nhỏ nhất (nếu có). (Toán 12 Kết nối tri thức, Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b4-4",
+   "q": "Đồ thị hàm số y = (ax² + bx + c)/(mx + n) có đặc điểm gì?; Đồ thị hàm số phân thức bậc hai trên bậc nhất",
+   "a": "Đồ thị hàm số y = (ax² + bx + c)/(mx + n) (a ≠ 0, m ≠ 0, tử không chia hết cho mẫu) có tiệm cận đứng x = −n/m và một tiệm cận xiên; giao điểm của hai tiệm cận là tâm đối xứng của đồ thị. Hàm số có hai cực trị hoặc không có cực trị. (Toán 12 Kết nối tri thức, Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b14-6",
+   "q": "Phương trình mặt phẳng đi qua ba điểm không thẳng hàng?",
+   "a": "Mặt phẳng đi qua ba điểm A, B, C không thẳng hàng có vectơ pháp tuyến n = [vectơ AB, vectơ AC]. Viết phương trình mặt phẳng đi qua A với vectơ pháp tuyến n đó. (Toán 12 Kết nối tri thức, Bài 14. Phương trình mặt phẳng.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b15-4",
+   "q": "Phương trình đường thẳng đi qua hai điểm trong không gian?",
+   "a": "Đường thẳng đi qua hai điểm phân biệt A, B có vectơ chỉ phương u = vectơ AB. Phương trình tham số: x = xA + (xB − xA)t, y = yA + (yB − yA)t, z = zA + (zB − zA)t. (Toán 12 Kết nối tri thức, Bài 15. Phương trình đường thẳng trong không gian.)",
+   "mon": "Toán",
+   "lop": "12"
+  },
+  {
+   "id": "t12-b17-2",
+   "q": "Vị trí tương đối của mặt cầu và mặt phẳng?",
+   "a": "Cho mặt cầu tâm I bán kính R và mặt phẳng (P), d là khoảng cách từ I đến (P). Nếu d > R thì (P) không cắt mặt cầu; d = R thì (P) tiếp xúc mặt cầu; d < R thì (P) cắt mặt cầu theo một đường tròn có bán kính r = √(R² − d²). (Toán 12 Kết nối tri thức, Bài 17. Phương trình mặt cầu.)",
+   "mon": "Toán",
+   "lop": "12"
   }
  ]
 }
